@@ -1,0 +1,2515 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nazwa Aulia — Toko Celana Modern &amp; Lengkap</title>
+  <style>
+    :root {
+      --bg: #f8f6f2;
+      --surface: #ffffff;
+      --surface-soft: #f1ede6;
+      --ink: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #111827;
+      --accent-hover: #27272a;
+      --accent-soft: #eef2ff;
+      --gold: #b45309;
+      --gold-bg: #fef3c7;
+      --sale: #be123c;
+      --sale-bg: #ffe4e6;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --wa: #16a34a;
+      --wa-hover: #15803d;
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Promo Bar */
+    .topbar {
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 13px;
+      padding: 8px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-left,
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #e4e4e7;
+      transition: color 0.2s;
+    }
+
+    .topbar-link:hover {
+      color: #ffffff;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 74px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #18181b 0%, #3f3f46 100%);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.5px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-title {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.2;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-wa-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: var(--success-bg);
+      color: var(--success);
+      font-size: 13px;
+      font-weight: 700;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn-wa-pill:hover {
+      background: #bbf7d0;
+      transform: translateY(-1px);
+    }
+
+    .btn-cart {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .btn-cart:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .cart-badge {
+      background: #ffffff;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 800;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      display: inline-grid;
+      place-items: center;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 28px 0 18px;
+    }
+
+    .hero-card {
+      background: linear-gradient(125deg, #ffffff 0%, #f3efe8 65%, #e8e2d8 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .hero-title {
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 580px;
+      margin-bottom: 22px;
+    }
+
+    .hero-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-soft);
+      border-color: #cbd5e1;
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      background: var(--wa);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .btn-wa:hover {
+      background: var(--wa-hover);
+      transform: translateY(-1px);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(24, 24, 27, 0.1);
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(24, 24, 27, 0.08);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .stat-num {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .hero-showcase {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .hero-mini-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-mini-img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      background: var(--surface-soft);
+    }
+
+    .hero-mini-body {
+      padding: 10px 12px;
+    }
+
+    .hero-mini-title {
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .hero-mini-price {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Benefits Strip */
+    .benefits {
+      padding: 14px 0 24px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .benefit-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .benefit-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .benefit-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .benefit-text {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Filter & Toolbar Section */
+    .catalog-section {
+      padding: 12px 0 56px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .filter-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filter-top {
+      display: grid;
+      grid-template-columns: 1.5fr 0.8fr 0.8fr auto;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .input-control,
+    .select-control {
+      width: 100%;
+      height: 42px;
+      padding: 0 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .input-control:focus,
+    .select-control:focus {
+      border-color: var(--ink);
+      box-shadow: 0 0 0 3px rgba(24, 24, 27, 0.08);
+    }
+
+    .category-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cat-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--surface-soft);
+      color: var(--muted);
+      border: 1px solid transparent;
+      transition: all 0.18s;
+    }
+
+    .cat-btn:hover {
+      color: var(--ink);
+      background: #e7e2d8;
+    }
+
+    .cat-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .result-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: #d4d4d8;
+    }
+
+    .product-media {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      background: var(--surface-soft);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .product-card:hover .product-media img {
+      transform: scale(1.04);
+    }
+
+    .badge-row {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      pointer-events: none;
+    }
+
+    .badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-cat {
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      border: 1px solid rgba(24, 24, 27, 0.08);
+    }
+
+    .badge-tag-sale {
+      background: var(--sale-bg);
+      color: var(--sale);
+    }
+
+    .badge-tag-best {
+      background: var(--gold-bg);
+      color: var(--gold);
+    }
+
+    .badge-tag-new {
+      background: var(--accent-soft);
+      color: #1d4ed8;
+    }
+
+    .product-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .product-title {
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+
+    .product-title:hover {
+      text-decoration: underline;
+    }
+
+    .product-fabric {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .price-now {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .price-old {
+      font-size: 12px;
+      color: #71717a;
+      text-decoration: line-through;
+    }
+
+    .option-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .option-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .swatches {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .swatch-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 1px #cbd5e1;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .swatch-btn.active {
+      box-shadow: 0 0 0 2px var(--ink);
+      transform: scale(1.12);
+    }
+
+    .size-pills {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .size-pill {
+      min-width: 34px;
+      height: 28px;
+      padding: 0 7px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      transition: all 0.15s;
+    }
+
+    .size-pill:hover {
+      border-color: var(--ink);
+    }
+
+    .size-pill.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .card-actions {
+      margin-top: auto;
+      padding-top: 6px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    .btn-add {
+      height: 38px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.18s;
+    }
+
+    .btn-add:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-detail {
+      height: 38px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      transition: background 0.18s;
+    }
+
+    .btn-detail:hover {
+      background: var(--surface-soft);
+    }
+
+    /* Size Chart Section */
+    .info-section {
+      padding: 10px 0 56px;
+    }
+
+    .size-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 560px;
+    }
+
+    th,
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    th {
+      background: var(--surface-soft);
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #111827;
+      color: #e4e4e7;
+      padding: 44px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .footer-text {
+      font-size: 13px;
+      color: #a1a1aa;
+      margin-bottom: 8px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+      color: #d4d4d8;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: #a1a1aa;
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 45;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: var(--wa);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 800;
+      box-shadow: 0 12px 28px rgba(22, 163, 74, 0.35);
+      transition: transform 0.18s, background 0.18s;
+    }
+
+    .wa-float:hover {
+      background: var(--wa-hover);
+      transform: translateY(-2px);
+    }
+
+    /* Drawer & Modal */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(3px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .backdrop.open {
+      display: flex;
+    }
+
+    .drawer-backdrop {
+      justify-content: flex-end;
+      padding: 0;
+    }
+
+    .drawer {
+      width: 100%;
+      max-width: 430px;
+      height: 100vh;
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .drawer-head,
+    .modal-head {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .drawer-title,
+    .modal-title {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .btn-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+    }
+
+    .btn-close:hover {
+      background: #e4e4e7;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cart-empty {
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--muted);
+    }
+
+    .cart-item {
+      display: grid;
+      grid-template-columns: 68px 1fr;
+      gap: 12px;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+    }
+
+    .cart-item img {
+      width: 68px;
+      height: 86px;
+      object-fit: cover;
+      border-radius: 8px;
+      background: var(--surface-soft);
+    }
+
+    .cart-item-title {
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .cart-item-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .cart-item-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .qty-box {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      background: var(--surface-soft);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .qty-val {
+      padding: 0 9px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .btn-remove {
+      font-size: 12px;
+      color: var(--sale);
+      font-weight: 700;
+    }
+
+    .drawer-foot {
+      padding: 16px 20px;
+      border-top: 1px solid var(--border);
+      background: #fafafa;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 13px;
+    }
+
+    .total-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 15px;
+      font-weight: 800;
+      padding-top: 4px;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 780px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 22px;
+      padding: 20px;
+    }
+
+    .modal-img-box {
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .modal-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .modal-details {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .modal-care {
+      background: var(--surface-soft);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 20px);
+      background: var(--accent);
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 80;
+      transition: opacity 0.2s, transform 0.2s;
+      box-shadow: var(--shadow-md);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1080px) {
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .hero-card {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-top {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .nav-links {
+        display: none;
+      }
+
+      .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .modal-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .hero-card {
+        padding: 22px 18px;
+      }
+
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .benefits-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-top {
+        grid-template-columns: 1fr;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .btn-wa-pill span {
+        display: none;
+      }
+
+      .wa-float span {
+        display: none;
+      }
+
+      .wa-float {
+        width: 50px;
+        height: 50px;
+        padding: 0;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span>Koleksi Celana Lengkap • Ukuran S – XXL</span>
+      </div>
+      <div class="topbar-right">
+        <a class="topbar-link" href="https://wa.me/6282249583860" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.02c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.66-.14.27.1 1.71.81 2.01.96.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          <span>WA Nazwa Aulia: 0822-4958-3860</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <div class="brand-mark">NA</div>
+        <div>
+          <div class="brand-title">Nazwa Aulia</div>
+          <div class="brand-sub">Toko Celana • WA 0822-4958-3860</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#katalog">Katalog Celana</a>
+        <a href="#panduan-ukuran">Panduan Ukuran</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn-wa-pill" href="https://wa.me/6282249583860?text=Halo%20Nazwa%20Aulia%2C%20saya%20ingin%20bertanya%20soal%20koleksi%20celana." target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.02c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.66-.14.27.1 1.71.81 2.01.96.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          <span>Chat WA</span>
+        </a>
+
+        <button type="button" class="btn-cart" id="openCartBtn" aria-label="Buka Keranjang Belanja">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Keranjang</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div>
+          <div class="hero-kicker">Milik Nazwa Aulia • Pengiriman Seluruh Indonesia</div>
+          <h1 class="hero-title">Pilihan Celana Harian, Kerja &amp; Santai Paling Nyaman</h1>
+          <p class="hero-desc">
+            Temukan 18 model celana pilihan mulai dari Highwaist Jeans, Kulot Scuba &amp; Crinkle, Cargo Parasut &amp; Twill, Chino, hingga Celana Bahan Formal. Pilih warna dan ukuran S–XXL, lalu pesan langsung ke WhatsApp <strong>0822-4958-3860</strong>.
+          </p>
+          <div class="hero-cta">
+            <a href="#katalog" class="btn-primary">Lihat 18 Pilihan Celana</a>
+            <a href="https://wa.me/6282249583860?text=Halo%20Nazwa%20Aulia%2C%20saya%20mau%20pesan%20celana." target="_blank" rel="noopener noreferrer" class="btn-wa">
+              Pesan via WhatsApp
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <div class="stat-num">18 Model</div>
+              <div class="stat-label">Variasi celana lengkap</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">S – XXL</div>
+              <div class="stat-label">Pilihan ukuran &amp; warna</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">0822-4958-3860</div>
+              <div class="stat-label">Admin langsung Nazwa Aulia</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" id="heroShowcase"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="benefits">
+    <div class="container">
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="benefit-title">18 Variasi Model</div>
+            <div class="benefit-text">Jeans, kulot, cargo, chino, formal, hingga kasual.</div>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="benefit-title">Bahan Terkurasi</div>
+            <div class="benefit-text">Denim non-stretch &amp; stretch, scuba, crinkle, twill, linen.</div>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="benefit-title">Checkout Instan WA</div>
+            <div class="stat-label" style="font-size:12px;">Format pesanan otomatis ke 0822-4958-3860.</div>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+            </svg>
+          </div>
+          <div>
+            <div class="benefit-title">Panduan Size Jelas</div>
+            <div class="benefit-text">Tersedia detail ukuran lingkar pinggang &amp; panjang.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section class="catalog-section" id="katalog">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Katalog Celana Nazwa Aulia</h2>
+          <p class="section-sub">Klik warna atau ukuran langsung di kartu produk, lalu masukkan ke keranjang.</p>
+        </div>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-top">
+          <input
+            type="search"
+            id="searchInput"
+            class="input-control"
+            placeholder="Cari model celana atau bahan (contoh: kulot, jeans, cargo, chino, linen)..."
+            aria-label="Cari celana"
+          />
+          <select id="priceFilter" class="select-control" aria-label="Filter rentang harga">
+            <option value="all">Semua Rentang Harga</option>
+            <option value="under100">Di bawah Rp 100.000</option>
+            <option value="100to150">Rp 100.000 – Rp 150.000</option>
+            <option value="above150">Di atas Rp 150.000</option>
+          </select>
+          <select id="sortSelect" class="select-control" aria-label="Urutkan produk">
+            <option value="default">Urutan: Rekomendasi</option>
+            <option value="price-asc">Harga: Terendah ke Tertinggi</option>
+            <option value="price-desc">Harga: Tertinggi ke Terendah</option>
+            <option value="name-asc">Nama: A – Z</option>
+          </select>
+          <button type="button" id="resetFilterBtn" class="btn-secondary" style="height:42px; padding:0 14px;">Reset</button>
+        </div>
+
+        <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Kategori Celana"></div>
+      </div>
+
+      <div class="result-bar">
+        <span id="resultCount">Menampilkan 18 produk celana</span>
+        <span>Pemilik Toko: <strong>Nazwa Aulia</strong> • WA: <strong>0822-4958-3860</strong></span>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- Size Guide -->
+  <section class="info-section" id="panduan-ukuran">
+    <div class="container">
+      <div class="size-card">
+        <h2 class="section-title" style="font-size:22px;">Panduan Ukuran Celana (Estimasi Umum)</h2>
+        <p class="section-sub" style="margin-top:4px;">
+          Toleransi jahitan sekitar 1–2 cm. Anda bisa konsultasi ukuran pas dengan tinggi/berat badan ke WA <strong>0822-4958-3860</strong>.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Ukuran</th>
+                <th>Lingkar Pinggang</th>
+                <th>Lingkar Pinggul</th>
+                <th>Panjang Celana</th>
+                <th>Estimasi BB</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>S</strong></td>
+                <td>64 – 68 cm</td>
+                <td>86 – 90 cm</td>
+                <td>94 – 98 cm</td>
+                <td>40 – 47 kg</td>
+              </tr>
+              <tr>
+                <td><strong>M</strong></td>
+                <td>69 – 73 cm</td>
+                <td>91 – 95 cm</td>
+                <td>96 – 100 cm</td>
+                <td>48 – 55 kg</td>
+              </tr>
+              <tr>
+                <td><strong>L</strong></td>
+                <td>74 – 79 cm</td>
+                <td>96 – 101 cm</td>
+                <td>98 – 102 cm</td>
+                <td>56 – 64 kg</td>
+              </tr>
+              <tr>
+                <td><strong>XL</strong></td>
+                <td>80 – 86 cm</td>
+                <td>102 – 108 cm</td>
+                <td>100 – 104 cm</td>
+                <td>65 – 74 kg</td>
+              </tr>
+              <tr>
+                <td><strong>XXL</strong></td>
+                <td>87 – 94 cm</td>
+                <td>109 – 116 cm</td>
+                <td>100 – 105 cm</td>
+                <td>75 – 85+ kg</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="kontak">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Nazwa Aulia — Toko Celana</div>
+          <p class="footer-text">
+            Menyediakan beragam pilihan celana kasual, kerja, denim, kulot, cargo, hingga celana formal dengan pemesanan cepat langsung via WhatsApp.
+          </p>
+          <p class="footer-text"><strong>Pemilik:</strong> Nazwa Aulia</p>
+          <p class="footer-text"><strong>WhatsApp:</strong> 0822-4958-3860</p>
+        </div>
+
+        <div>
+          <div class="footer-title">Kategori Celana</div>
+          <div class="footer-links">
+            <a href="#katalog" data-jump-cat="Jeans">Jeans &amp; Denim</a>
+            <a href="#katalog" data-jump-cat="Kulot">Kulot &amp; Palazzo</a>
+            <a href="#katalog" data-jump-cat="Cargo">Cargo &amp; Parasut</a>
+            <a href="#katalog" data-jump-cat="Chino">Chino &amp; Kasual</a>
+            <a href="#katalog" data-jump-cat="Formal">Celana Bahan &amp; Formal</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-title">Layanan &amp; Pemesanan</div>
+          <div class="footer-links">
+            <a href="#panduan-ukuran">Panduan Ukuran (S – XXL)</a>
+            <a href="https://wa.me/6282249583860?text=Halo%20Nazwa%20Aulia%2C%20saya%20ingin%20cek%20stok%20celana." target="_blank" rel="noopener noreferrer">Chat WhatsApp 0822-4958-3860</a>
+            <a href="#" id="footerOpenCart">Buka Keranjang Belanja</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="yearNow"></span> Nazwa Aulia. Seluruh hak cipta dilindungi.</span>
+        <span>WhatsApp Resmi: 0822-4958-3860</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WA -->
+  <a
+    href="https://wa.me/6282249583860?text=Halo%20Nazwa%20Aulia%2C%20saya%20ingin%20order%20celana."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Chat WhatsApp Nazwa Aulia"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.02c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.66-.14.27.1 1.71.81 2.01.96.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+    <span>0822-4958-3860</span>
+  </a>
+
+  <!-- Cart Drawer -->
+  <div class="backdrop drawer-backdrop" id="cartBackdrop" aria-hidden="true">
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="drawer-head">
+        <h2 class="drawer-title" id="cartDrawerTitle">Keranjang Belanja</h2>
+        <button type="button" class="btn-close" id="closeCartBtn" aria-label="Tutup Keranjang">&times;</button>
+      </div>
+
+      <div class="drawer-body" id="cartItemsContainer"></div>
+
+      <div class="drawer-foot">
+        <div class="form-group">
+          <label for="buyerName" class="form-label">Nama Penerima</label>
+          <input type="text" id="buyerName" class="form-control" placeholder="Contoh: Rina Maharani" />
+        </div>
+        <div class="form-group">
+          <label for="buyerAddress" class="form-label">Alamat Lengkap / Kecamatan</label>
+          <input type="text" id="buyerAddress" class="form-control" placeholder="Contoh: Jl. Melati No. 12, Pamulang, Tangerang Selatan" />
+        </div>
+        <div class="form-group">
+          <label for="buyerNote" class="form-label">Catatan Tambahan (Opsional)</label>
+          <input type="text" id="buyerNote" class="form-control" placeholder="Contoh: Minta dipacking rapi" />
+        </div>
+
+        <div class="total-line">
+          <span>Total Estimasi</span>
+          <span id="cartTotalText">Rp 0</span>
+        </div>
+
+        <button type="button" class="btn-wa" id="checkoutWaBtn" style="width:100%;">
+          Checkout ke WA Nazwa Aulia (0822-4958-3860)
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Detail Modal -->
+  <div class="backdrop" id="detailBackdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+      <div class="modal-head">
+        <h2 class="modal-title" id="detailModalTitle">Detail Produk</h2>
+        <button type="button" class="btn-close" id="closeDetailBtn" aria-label="Tutup Detail">&times;</button>
+      </div>
+      <div class="modal-grid" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const WA_NUMBER = "6282249583860";
+    const WA_DISPLAY = "0822-4958-3860";
+    const OWNER_NAME = "Nazwa Aulia";
+
+    function createSvgDataUrl(label, sublabel, bgStart, bgEnd, accentColor) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="${bgStart}"/>
+            <stop offset="100%" stop-color="${bgEnd}"/>
+          </linearGradient>
+        </defs>
+        <rect width="600" height="800" fill="url(#g)"/>
+        <circle cx="490" cy="130" r="110" fill="${accentColor}" fill-opacity="0.12"/>
+        <circle cx="110" cy="670" r="140" fill="${accentColor}" fill-opacity="0.10"/>
+        <g transform="translate(175, 130)" fill="none" stroke="${accentColor}" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M55 20 H195 L220 470 H135 L125 185 L115 470 H30 Z"/>
+          <path d="M55 75 H195" stroke-width="6"/>
+          <path d="M90 20 V85" stroke-width="5"/>
+          <path d="M160 20 V85" stroke-width="5"/>
+        </g>
+        <rect x="48" y="615" width="504" height="136" rx="22" fill="#ffffff" fill-opacity="0.92"/>
+        <text x="74" y="666" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#18181b">${escapeXml(label)}</text>
+        <text x="74" y="704" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#52525b">${escapeXml(sublabel)}</text>
+        <text x="74" y="734" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="${accentColor}">Nazwa Aulia Pants Store</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    function escapeXml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&apos;");
+    }
+
+    const PRODUCTS = [
+      {
+        id: "cel-01",
+        name: "Highwaist Loose Jeans",
+        category: "Jeans",
+        tag: "Terlaris",
+        price: 135000,
+        oldPrice: 165000,
+        fabric: "Denim 12 oz Non-Stretch",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Medium Wash", hex: "#5b7c99" },
+          { name: "Light Blue", hex: "#93b5cf" },
+          { name: "Midnight Blue", hex: "#243b53" }
+        ],
+        care: "Cuci terpisah pada 2 pencucian awal, balik celana saat dijemur, hindari pemutih.",
+        desc: "Potongan pinggang tinggi dengan kaki lurus longgar yang memberi siluet jenjang dan nyaman dipakai seharian.",
+        img: createSvgDataUrl("Highwaist Loose Jeans", "Denim 12 oz • Potongan Lurus", "#dbeafe", "#bfdbfe", "#1d4ed8")
+      },
+      {
+        id: "cel-02",
+        name: "Baggy Denim Vintage",
+        category: "Jeans",
+        tag: "Baru",
+        price: 145000,
+        oldPrice: null,
+        fabric: "Denim Washed Katun",
+        sizes: ["S", "M", "L", "XL"],
+        colors: [
+          { name: "Vintage Ice", hex: "#a3bfd9" },
+          { name: "Slate Wash", hex: "#475569" }
+        ],
+        care: "Cuci dengan air dingin, jangan diperas terlalu keras agar efek washing tetap awet.",
+        desc: "Gaya streetwear santai dengan potongan longgar dari paha hingga mata kaki, cocok dipadukan dengan kaus atau crop top.",
+        img: createSvgDataUrl("Baggy Denim Vintage", "Denim Washed • Gaya Santai", "#e0f2fe", "#bae6fd", "#0369a1")
+      },
+      {
+        id: "cel-03",
+        name: "Boyfriend Jeans Classic",
+        category: "Jeans",
+        tag: null,
+        price: 129000,
+        oldPrice: 149000,
+        fabric: "Soft Denim Stretch",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Classic Indigo", hex: "#334e68" },
+          { name: "Sky Fade", hex: "#7fa6c9" }
+        ],
+        care: "Cuci dengan mode lembut dan setrika suhu sedang di bagian dalam.",
+        desc: "Memiliki sedikit elastisitas sehingga terasa fleksibel saat duduk atau beraktivitas aktif.",
+        img: createSvgDataUrl("Boyfriend Jeans Classic", "Soft Denim Stretch • Fleksibel", "#e2e8f0", "#cbd5e1", "#334155")
+      },
+      {
+        id: "cel-04",
+        name: "Cutbray Flare Jeans",
+        category: "Jeans",
+        tag: "Terlaris",
+        price: 139000,
+        oldPrice: null,
+        fabric: "Stretch Denim Premium",
+        sizes: ["S", "M", "L", "XL"],
+        colors: [
+          { name: "Dark Indigo", hex: "#1e293b" },
+          { name: "Snow Blue", hex: "#94a3b8" }
+        ],
+        care: "Cuci balik dan jemur di tempat teduh agar warna tidak cepat pudar.",
+        desc: "Fit pas di paha dan melebar halus ke bawah untuk tampilan lebih proporsional dan rapi.",
+        img: createSvgDataUrl("Cutbray Flare Jeans", "Stretch Denim • Flare Halus", "#ede9fe", "#ddd6fe", "#5b21b6")
+      },
+      {
+        id: "cel-05",
+        name: "Kulot Scuba Premium",
+        category: "Kulot",
+        tag: "Terlaris",
+        price: 98000,
+        oldPrice: 120000,
+        fabric: "Scuba Gramasi Tebal",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Hitam", hex: "#18181b" },
+          { name: "Milo", hex: "#9a7b63" },
+          { name: "Cream", hex: "#e5dec9" },
+          { name: "Burgundy", hex: "#7f1d1d" }
+        ],
+        care: "Cuci tangan atau mesin putaran rendah, tidak perlu disetrika panas.",
+        desc: "Jatuh kain halus dan tidak mudah kusut, ideal untuk kuliah, kantor santai, maupun jalan sore.",
+        img: createSvgDataUrl("Kulot Scuba Premium", "Scuba Tebal • Jatuh & Rapi", "#f5f5f4", "#e7e5e4", "#292524")
+      },
+      {
+        id: "cel-06",
+        name: "Kulot Crinkle Airflow",
+        category: "Kulot",
+        tag: "Baru",
+        price: 85000,
+        oldPrice: null,
+        fabric: "Crinkle Airflow Adem",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Sage", hex: "#7c9082" },
+          { name: "Broken White", hex: "#f4f1ea" },
+          { name: "Mocassin", hex: "#b08968" }
+        ],
+        care: "Cuci dengan air suhu normal, tidak perlu disetrika agar tekstur crinkle tetap natural.",
+        desc: "Ringan, bertekstur khas, dan sejuk dipakai untuk cuaca panas serta aktivitas harian.",
+        img: createSvgDataUrl("Kulot Crinkle Airflow", "Crinkle Airflow • Adem & Ringan", "#ecfdf5", "#d1fae5", "#047857")
+      },
+      {
+        id: "cel-07",
+        name: "Palazzo Linen Flow",
+        category: "Kulot",
+        tag: null,
+        price: 115000,
+        oldPrice: 135000,
+        fabric: "Linen Rami Blend",
+        sizes: ["S", "M", "L", "XL"],
+        colors: [
+          { name: "Oatmeal", hex: "#d6cbbd" },
+          { name: "Olive", hex: "#6b705c" },
+          { name: "Espresso", hex: "#4a3525" }
+        ],
+        care: "Cuci lembut dengan detergen cair, jemur mendatar agar tidak melar.",
+        desc: "Potongan lebar berkarakter elegan dengan nuansa natural yang mudah dipadukan dengan atasan polos.",
+        img: createSvgDataUrl("Palazzo Linen Flow", "Linen Blend • Lebar & Elegan", "#fef3c7", "#fde68a", "#b45309")
+      },
+      {
+        id: "cel-08",
+        name: "Cargo Parasut Utility",
+        category: "Cargo",
+        tag: "Terlaris",
+        price: 119000,
+        oldPrice: 140000,
+        fabric: "Parasut Despo Halus",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Charcoal", hex: "#374151" },
+          { name: "Army Green", hex: "#4b5320" },
+          { name: "Khaki", hex: "#c2b280" }
+        ],
+        care: "Lap noda ringan atau cuci air dingin, keringkan dengan diangin-anginkan.",
+        desc: "Dilengkapi saku samping fungsional dan tali serut di bagian bawah untuk menyesuaikan gaya.",
+        img: createSvgDataUrl("Cargo Parasut Utility", "Parasut Halus • Saku Fungsional", "#f1f5f9", "#e2e8f0", "#0f172a")
+      },
+      {
+        id: "cel-09",
+        name: "Cargo Twill Street",
+        category: "Cargo",
+        tag: "Baru",
+        price: 132000,
+        oldPrice: null,
+        fabric: "Katun Twill Non-Stretch",
+        sizes: ["S", "M", "L", "XL"],
+        colors: [
+          { name: "Ash Grey", hex: "#9ca3af" },
+          { name: "Hitam Pekat", hex: "#111827" },
+          { name: "Sand", hex: "#d2b48c" }
+        ],
+        care: "Cuci dengan warna senada, setrika suhu sedang.",
+        desc: "Bahan twill kokoh dengan detail saku cargo tegas, cocok untuk tampilan kasual maskulin maupun edgy.",
+        img: createSvgDataUrl("Cargo Twill Street", "Katun Twill • Kokoh & Tegas", "#e4e4e7", "#d4d4d8", "#18181b")
+      },
+      {
+        id: "cel-10",
+        name: "Chino Slim Fit Stretch",
+        category: "Chino",
+        tag: null,
+        price: 118000,
+        oldPrice: 135000,
+        fabric: "Cotton Twill Stretch",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Khaki Muda", hex: "#c8b69b" },
+          { name: "Navy", hex: "#1e3a8a" },
+          { name: "Abu Tua", hex: "#4b5563" }
+        ],
+        care: "Cuci mesin suhu normal, setrika hangat agar lipatan tetap rapi.",
+        desc: "Potongan ramping modern yang rapi dipakai ke kampus, rapat kasual, maupun acara semi-formal.",
+        img: createSvgDataUrl("Chino Slim Fit Stretch", "Twill Stretch • Rapi & Modern", "#fef9c3", "#fef08a", "#a16207")
+      },
+      {
+        id: "cel-11",
+        name: "Chino Regular Ankle",
+        category: "Chino",
+        tag: null,
+        price: 112000,
+        oldPrice: null,
+        fabric: "Katun Chino Halus",
+        sizes: ["S", "M", "L", "XL"],
+        colors: [
+          { name: "Coklat Tan", hex: "#a67c52" },
+          { name: "Hitam", hex: "#18181b" }
+        ],
+        care: "Cuci dan jemur terbalik agar permukaan kain halus tetap terjaga.",
+        desc: "Panjang sebatas mata kaki dengan potongan lurus nyaman untuk dipadukan dengan sneakers atau loafers.",
+        img: createSvgDataUrl("Chino Regular Ankle", "Katun Chino • Potongan Ankle", "#ffedd5", "#fed7aa", "#c2410c")
+      },
+      {
+        id: "cel-12",
+        name: "Celana Bahan Highwaist",
+        category: "Formal",
+        tag: "Terlaris",
+        price: 125000,
+        oldPrice: 150000,
+        fabric: "Semiywool / Wollpeach Premium",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Hitam Formal", hex: "#111827" },
+          { name: "Abu Mist", hex: "#9ca3af" },
+          { name: "Coklat Tua", hex: "#3f2e21" }
+        ],
+        care: "Gunakan mode cuci lembut atau dry clean, setrika dengan kain pelapis.",
+        desc: "Jahitan rapi dengan jatuh kain formal yang elegan untuk kerja kantor, sidang, atau acara resmi.",
+        img: createSvgDataUrl("Celana Bahan Highwaist", "Semiywool • Kerja & Formal", "#f3f4f6", "#e5e7eb", "#1f2937")
+      },
+      {
+        id: "cel-13",
+        name: "Straight Trousers Office",
+        category: "Formal",
+        tag: "Baru",
+        price: 138000,
+        oldPrice: null,
+        fabric: "Poly-Viscose Tailored",
+        sizes: ["S", "M", "L", "XL"],
+        colors: [
+          { name: "Charcoal Suit", hex: "#334155" },
+          { name: "Ivory", hex: "#f5f5dc" }
+        ],
+        care: "Setrika uap atau suhu rendah, gantung dengan hanger celana.",
+        desc: "Potongan lurus berstruktur dengan detail lipit depan untuk tampilan profesional sepanjang hari.",
+        img: createSvgDataUrl("Straight Trousers Office", "Poly-Viscose • Potongan Rapi", "#e0e7ff", "#c7d2fe", "#3730a3")
+      },
+      {
+        id: "cel-14",
+        name: "Celana Kain Pleats",
+        category: "Formal",
+        tag: null,
+        price: 122000,
+        oldPrice: null,
+        fabric: "Kain Gabardine Halus",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Espresso", hex: "#3b2f2f" },
+          { name: "Slate", hex: "#64748b" }
+        ],
+        care: "Cuci dengan air dingin dan setrika bagian lipit secara perlahan.",
+        desc: "Memberikan ruang gerak ekstra di bagian pinggul serta tampilan sopan dan terstruktur.",
+        img: createSvgDataUrl("Celana Kain Pleats", "Gabardine Halus • Detail Lipit", "#f1f5f9", "#cbd5e1", "#0f172a")
+      },
+      {
+        id: "cel-15",
+        name: "Jogger Fleece Nyaman",
+        category: "Kasual",
+        tag: null,
+        price: 95000,
+        oldPrice: 115000,
+        fabric: "Cotton Fleece Lembut",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Grey Heather", hex: "#a1a1aa" },
+          { name: "Hitam", hex: "#18181b" },
+          { name: "Maroon", hex: "#7f1d1d" }
+        ],
+        care: "Cuci dengan air dingin, hindari pengering bersuhu terlalu panas.",
+        desc: "Dilengkapi karet pinggang elastis dan rib di pergelangan kaki, pas untuk santai, olahraga ringan, atau traveling.",
+        img: createSvgDataUrl("Jogger Fleece Nyaman", "Cotton Fleece • Santai & Hangat", "#f4f4f5", "#e4e4e7", "#27272a")
+      },
+      {
+        id: "cel-16",
+        name: "Bermuda Linen Shorts",
+        category: "Kasual",
+        tag: "Baru",
+        price: 79000,
+        oldPrice: null,
+        fabric: "Linen Katun Ringan",
+        sizes: ["S", "M", "L", "XL"],
+        colors: [
+          { name: "Putih Tulang", hex: "#f5f2eb" },
+          { name: "Beige", hex: "#d8c3a5" },
+          { name: "Olive Muda", hex: "#9aa583" }
+        ],
+        care: "Cuci lembut dengan tangan, jemur di tempat teduh.",
+        desc: "Celana pendek selutut dengan potongan longgar yang sejuk untuk bersantai di rumah atau liburan.",
+        img: createSvgDataUrl("Bermuda Linen Shorts", "Linen Katun • Pendek & Sejuk", "#fafaf9", "#e7e5e4", "#44403c")
+      },
+      {
+        id: "cel-17",
+        name: "Tartan Plaid Pants",
+        category: "Kasual",
+        tag: null,
+        price: 109000,
+        oldPrice: 129000,
+        fabric: "Flanel Kotak Halus",
+        sizes: ["S", "M", "L", "XL"],
+        colors: [
+          { name: "Plaid Abu-Hitam", hex: "#52525b" },
+          { name: "Plaid Coklat", hex: "#7c5840" }
+        ],
+        care: "Cuci dengan detergen lembut, jangan direndam terlalu lama.",
+        desc: "Motif kotak klasik yang memberi sentuhan berbeda pada gaya kasual sehari-hari.",
+        img: createSvgDataUrl("Tartan Plaid Pants", "Flanel Kotak • Motif Klasik", "#fee2e2", "#fecaca", "#b91c1c")
+      },
+      {
+        id: "cel-18",
+        name: "Flare Knit Ribbed Pants",
+        category: "Kasual",
+        tag: "Terlaris",
+        price: 89000,
+        oldPrice: 105000,
+        fabric: "Knit Ribbed Elastis",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: [
+          { name: "Caramel", hex: "#b4693e" },
+          { name: "Hitam", hex: "#18181b" },
+          { name: "Mauve", hex: "#a77988" }
+        ],
+        care: "Cuci terpisah, lipat saat menyimpan agar tidak molor di gantungan.",
+        desc: "Rajutan rib elastis yang mengikuti lekuk tubuh dengan nyaman dan memberi kesan santai nan manis.",
+        img: createSvgDataUrl("Flare Knit Ribbed Pants", "Knit Ribbed • Elastis & Nyaman", "#fce7f3", "#fbcfe8", "#be185d")
+      }
+    ];
+
+    const CATEGORIES = ["Semua", "Jeans", "Kulot", "Cargo", "Chino", "Formal", "Kasual"];
+
+    const state = {
+      category: "Semua",
+      search: "",
+      priceRange: "all",
+      sort: "default",
+      selectedColor: {},
+      selectedSize: {},
+      cart: []
+    };
+
+    PRODUCTS.forEach((p) => {
+      state.selectedColor[p.id] = p.colors[0].name;
+      state.selectedSize[p.id] = p.sizes.includes("M") ? "M" : p.sizes[0];
+    });
+
+    function formatRupiah(num) {
+      return "Rp " + Number(num || 0).toLocaleString("id-ID");
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => {
+        toast.classList.remove("show");
+      }, 2400);
+    }
+
+    function renderHeroShowcase() {
+      const showcase = document.getElementById("heroShowcase");
+      const picks = [PRODUCTS[0], PRODUCTS[4], PRODUCTS[7], PRODUCTS[11]];
+      showcase.innerHTML = picks
+        .map(
+          (item) => `
+          <div class="hero-mini-card" onclick="openDetailModal('${item.id}')" style="cursor:pointer;">
+            <img src="${item.img}" alt="${escapeXml(item.name)}" class="hero-mini-img" />
+            <div class="hero-mini-body">
+              <div class="hero-mini-title">${escapeXml(item.name)}</div>
+              <div class="hero-mini-price">${formatRupiah(item.price)}</div>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    function renderCategoryTabs() {
+      const tabsEl = document.getElementById("categoryTabs");
+      tabsEl.innerHTML = CATEGORIES.map((cat) => {
+        const count =
+          cat === "Semua"
+            ? PRODUCTS.length
+            : PRODUCTS.filter((p) => p.category === cat).length;
+        const activeClass = state.category === cat ? "active" : "";
+        return `
+          <button
+            type="button"
+            class="cat-btn ${activeClass}"
+            role="tab"
+            aria-selected="${state.category === cat}"
+            onclick="selectCategory('${cat}')"
+          >
+            ${cat} (${count})
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectCategory(cat) {
+      state.category = cat;
+      renderCategoryTabs();
+      renderProducts();
+    }
+
+    function getFilteredProducts() {
+      const q = state.search.trim().toLowerCase();
+      let list = PRODUCTS.filter((p) => {
+        const matchCat = state.category === "Semua" || p.category === state.category;
+        const matchQuery =
+          !q ||
+          p.name.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.fabric.toLowerCase().includes(q) ||
+          p.desc.toLowerCase().includes(q);
+
+        let matchPrice = true;
+        if (state.priceRange === "under100") matchPrice = p.price < 100000;
+        else if (state.priceRange === "100to150") matchPrice = p.price >= 100000 && p.price <= 150000;
+        else if (state.priceRange === "above150") matchPrice = p.price > 150000;
+
+        return matchCat && matchQuery && matchPrice;
+      });
+
+      if (state.sort === "price-asc") {
+        list = [...list].sort((a, b) => a.price - b.price);
+      } else if (state.sort === "price-desc") {
+        list = [...list].sort((a, b) => b.price - a.price);
+      } else if (state.sort === "name-asc") {
+        list = [...list].sort((a, b) => a.name.localeCompare(b.name, "id"));
+      }
+
+      return list;
+    }
+
+    function getTagBadge(tag) {
+      if (!tag) return "";
+      if (tag === "Terlaris") return `<span class="badge badge-tag-best">Terlaris</span>`;
+      if (tag === "Baru") return `<span class="badge badge-tag-new">Baru</span>`;
+      return `<span class="badge badge-tag-sale">${escapeXml(tag)}</span>`;
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("productGrid");
+      const resultCount = document.getElementById("resultCount");
+      const list = getFilteredProducts();
+
+      resultCount.textContent = `Menampilkan ${list.length} dari ${PRODUCTS.length} model celana`;
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div style="grid-column:1/-1; background:#ffffff; border:1px solid var(--border); border-radius:var(--radius-md); padding:40px 20px; text-align:center;">
+            <p style="font-size:16px; font-weight:800; margin-bottom:6px;">Produk celana tidak ditemukan</p>
+            <p style="font-size:13px; color:var(--muted); margin-bottom:14px;">Coba kata kunci lain atau reset filter kategori dan harga.</p>
+            <button type="button" class="btn-primary" onclick="resetFilters()">Tampilkan Semua Celana</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = list
+        .map((p) => {
+          const activeColor = state.selectedColor[p.id];
+          const activeSize = state.selectedSize[p.id];
+
+          const swatchesHtml = p.colors
+            .map((c) => {
+              const isAct = c.name === activeColor ? "active" : "";
+              return `
+                <button
+                  type="button"
+                  class="swatch-btn ${isAct}"
+                  style="background:${c.hex};"
+                  title="${escapeXml(c.name)}"
+                  aria-label="Warna ${escapeXml(c.name)}"
+                  onclick="setColor('${p.id}', '${escapeXml(c.name)}')"
+                ></button>
+              `;
+            })
+            .join("");
+
+          const sizesHtml = p.sizes
+            .map((sz) => {
+              const isAct = sz === activeSize ? "active" : "";
+              return `
+                <button
+                  type="button"
+                  class="size-pill ${isAct}"
+                  onclick="setSize('${p.id}', '${sz}')"
+                >${sz}</button>
+              `;
+            })
+            .join("");
+
+          return `
+            <article class="product-card">
+              <div class="product-media" onclick="openDetailModal('${p.id}')">
+                <img src="${p.img}" alt="${escapeXml(p.name)}" loading="lazy" />
+                <div class="badge-row">
+                  <span class="badge badge-cat">${escapeXml(p.category)}</span>
+                  ${getTagBadge(p.tag)}
+                </div>
+              </div>
+
+              <div class="product-body">
+                <div>
+                  <h3 class="product-title" onclick="openDetailModal('${p.id}')">${escapeXml(p.name)}</h3>
+                  <div class="product-fabric">${escapeXml(p.fabric)}</div>
+                </div>
+
+                <div class="price-row">
+                  <span class="price-now">${formatRupiah(p.price)}</span>
+                  ${p.oldPrice ? `<span class="price-old">${formatRupiah(p.oldPrice)}</span>` : ""}
+                </div>
+
+                <div class="option-block">
+                  <div class="option-label">Warna: <strong>${escapeXml(activeColor)}</strong></div>
+                  <div class="swatches">${swatchesHtml}</div>
+                </div>
+
+                <div class="option-block">
+                  <div class="option-label">Ukuran: <strong>${activeSize}</strong></div>
+                  <div class="size-pills">${sizesHtml}</div>
+                </div>
+
+                <div class="card-actions">
+                  <button type="button" class="btn-add" onclick="addToCart('${p.id}')">
+                    + Keranjang
+                  </button>
+                  <button type="button" class="btn-detail" onclick="openDetailModal('${p.id}')">
+                    Detail
+                  </button>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    function setColor(productId, colorName) {
+      state.selectedColor[productId] = colorName;
+      renderProducts();
+    }
+
+    function setSize(productId, size) {
+      state.selectedSize[productId] = size;
+      renderProducts();
+    }
+
+    function resetFilters() {
+      state.category = "Semua";
+      state.search = "";
+      state.priceRange = "all";
+      state.sort = "default";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("priceFilter").value = "all";
+      document.getElementById("sortSelect").value = "default";
+      renderCategoryTabs();
+      renderProducts();
+    }
+
+    function addToCart(productId, customColor, customSize) {
+      const prod = PRODUCTS.find((p) => p.id === productId);
+      if (!prod) return;
+      const color = customColor || state.selectedColor[productId] || prod.colors[0].name;
+      const size = customSize || state.selectedSize[productId] || prod.sizes[0];
+
+      const existing = state.cart.find(
+        (item) => item.id === prod.id && item.color === color && item.size === size
+      );
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({
+          id: prod.id,
+          name: prod.name,
+          price: prod.price,
+          img: prod.img,
+          color,
+          size,
+          qty: 1
+        });
+      }
+
+      updateCartUI();
+      showToast(`${prod.name} (${color}, ${size}) masuk keranjang`);
+    }
+
+    function changeQty(index, delta) {
+      const item = state.cart[index];
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        state.cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function removeCartItem(index) {
+      state.cart.splice(index, 1);
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalQty = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalPrice = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      document.getElementById("cartCount").textContent = totalQty;
+      document.getElementById("cartTotalText").textContent = formatRupiah(totalPrice);
+
+      const container = document.getElementById("cartItemsContainer");
+      if (state.cart.length === 0) {
+        container.innerHTML = `
+          <div class="cart-empty">
+            <p style="font-weight:800; color:var(--ink); margin-bottom:4px;">Keranjang masih kosong</p>
+            <p style="font-size:13px;">Pilih celana favorit Anda lalu klik tombol <strong>+ Keranjang</strong>.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = state.cart
+        .map(
+          (item, idx) => `
+          <div class="cart-item">
+            <img src="${item.img}" alt="${escapeXml(item.name)}" />
+            <div>
+              <div class="cart-item-title">${escapeXml(item.name)}</div>
+              <div class="cart-item-meta">Warna: ${escapeXml(item.color)} • Ukuran: ${escapeXml(item.size)}</div>
+              <div class="cart-item-meta" style="font-weight:700; color:var(--ink);">${formatRupiah(item.price)}</div>
+              <div class="cart-item-bottom">
+                <div class="qty-box">
+                  <button type="button" class="qty-btn" onclick="changeQty(${idx}, -1)" aria-label="Kurangi jumlah">-</button>
+                  <span class="qty-val">${item.qty}</span>
+                  <button type="button" class="qty-btn" onclick="changeQty(${idx}, 1)" aria-label="Tambah jumlah">+</button>
+                </div>
+                <button type="button" class="btn-remove" onclick="removeCartItem(${idx})">Hapus</button>
+              </div>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    function openCartDrawer() {
+      document.getElementById("cartBackdrop").classList.add("open");
+      document.getElementById("cartBackdrop").setAttribute("aria-hidden", "false");
+    }
+
+    function closeCartDrawer() {
+      document.getElementById("cartBackdrop").classList.remove("open");
+      document.getElementById("cartBackdrop").setAttribute("aria-hidden", "true");
+    }
+
+    function openDetailModal(productId) {
+      const prod = PRODUCTS.find((p) => p.id === productId);
+      if (!prod) return;
+
+      let modalColor = state.selectedColor[productId] || prod.colors[0].name;
+      let modalSize = state.selectedSize[productId] || prod.sizes[0];
+
+      document.getElementById("detailModalTitle").textContent = prod.name;
+      const body = document.getElementById("detailModalBody");
+
+      function drawModalContent() {
+        const swatches = prod.colors
+          .map(
+            (c) => `
+            <button
+              type="button"
+              class="swatch-btn ${c.name === modalColor ? "active" : ""}"
+              style="background:${c.hex};"
+              title="${escapeXml(c.name)}"
+              onclick="window.__setModalColor('${escapeXml(c.name)}')"
+            ></button>
+          `
+          )
+          .join("");
+
+        const sizes = prod.sizes
+          .map(
+            (sz) => `
+            <button
+              type="button"
+              class="size-pill ${sz === modalSize ? "active" : ""}"
+              onclick="window.__setModalSize('${sz}')"
+            >${sz}</button>
+          `
+          )
+          .join("");
+
+        const directText = encodeURIComponent(
+          `Halo ${OWNER_NAME} (${WA_DISPLAY}), saya ingin pesan:
+- Produk: ${prod.name}
+- Warna: ${modalColor}
+- Ukuran: ${modalSize}
+- Harga: ${formatRupiah(prod.price)}`
+        );
+
+        body.innerHTML = `
+          <div class="modal-img-box">
+            <img src="${prod.img}" alt="${escapeXml(prod.name)}" />
+          </div>
+          <div class="modal-details">
+            <div>
+              <span class="badge badge-cat" style="border:1px solid var(--border);">${escapeXml(prod.category)}</span>
+              ${getTagBadge(prod.tag)}
+            </div>
+            <div class="price-row">
+              <span class="price-now" style="font-size:20px;">${formatRupiah(prod.price)}</span>
+              ${prod.oldPrice ? `<span class="price-old">${formatRupiah(prod.oldPrice)}</span>` : ""}
+            </div>
+            <p style="font-size:13px; color:var(--muted);"><strong>Bahan:</strong> ${escapeXml(prod.fabric)}</p>
+            <p style="font-size:14px; color:var(--ink);">${escapeXml(prod.desc)}</p>
+
+            <div class="option-block">
+              <div class="option-label">Pilih Warna: <strong>${escapeXml(modalColor)}</strong></div>
+              <div class="swatches">${swatches}</div>
+            </div>
+
+            <div class="option-block">
+              <div class="option-label">Pilih Ukuran: <strong>${modalSize}</strong></div>
+              <div class="size-pills">${sizes}</div>
+            </div>
+
+            <div class="modal-care">
+              <strong>Perawatan Bahan:</strong> ${escapeXml(prod.care)}
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:8px; margin-top:4px;">
+              <button type="button" class="btn-primary" id="modalAddCartBtn">
+                Tambah ke Keranjang (${escapeXml(modalColor)}, ${modalSize})
+              </button>
+              <a href="https://wa.me/${WA_NUMBER}?text=${directText}" target="_blank" rel="noopener noreferrer" class="btn-wa">
+                Beli Langsung via WA (${WA_DISPLAY})
+              </a>
+            </div>
+          </div>
+        `;
+
+        document.getElementById("modalAddCartBtn").onclick = () => {
+          state.selectedColor[prod.id] = modalColor;
+          state.selectedSize[prod.id] = modalSize;
+          renderProducts();
+          addToCart(prod.id, modalColor, modalSize);
+          closeDetailModal();
+        };
+      }
+
+      window.__setModalColor = (c) => {
+        modalColor = c;
+        drawModalContent();
+      };
+      window.__setModalSize = (s) => {
+        modalSize = s;
+        drawModalContent();
+      };
+
+      drawModalContent();
+      document.getElementById("detailBackdrop").classList.add("open");
+      document.getElementById("detailBackdrop").setAttribute("aria-hidden", "false");
+    }
+
+    function closeDetailModal() {
+      document.getElementById("detailBackdrop").classList.remove("open");
+      document.getElementById("detailBackdrop").setAttribute("aria-hidden", "true");
+    }
+
+    function checkoutToWhatsApp() {
+      if (state.cart.length === 0) {
+        showToast("Keranjang masih kosong, pilih celana terlebih dahulu.");
+        return;
+      }
+
+      const name = document.getElementById("buyerName").value.trim();
+      const address = document.getElementById("buyerAddress").value.trim();
+      const note = document.getElementById("buyerNote").value.trim();
+
+      if (!name) {
+        showToast("Silakan isi nama penerima terlebih dahulu.");
+        document.getElementById("buyerName").focus();
+        return;
+      }
+      if (!address) {
+        showToast("Silakan isi alamat pengiriman terlebih dahulu.");
+        document.getElementById("buyerAddress").focus();
+        return;
+      }
+
+      const lines = [
+        `Halo *${OWNER_NAME}* (${WA_DISPLAY}), saya ingin melakukan pemesanan celana:`,
+        ""
+      ];
+
+      state.cart.forEach((item, index) => {
+        const subtotal = item.price * item.qty;
+        lines.push(
+          `${index + 1}. *${item.name}* — Warna: ${item.color}, Ukuran: ${item.size}, Jumlah: ${item.qty} (${formatRupiah(subtotal)})`
+        );
+      });
+
+      const total = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      lines.push("");
+      lines.push(`*Total Estimasi:* ${formatRupiah(total)}`);
+      lines.push(`*Nama Penerima:* ${name}`);
+      lines.push(`*Alamat:* ${address}`);
+      if (note) {
+        lines.push(`*Catatan:* ${note}`);
+      }
+
+      const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("
+"))}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    // Event Listeners
+    document.getElementById("openCartBtn").addEventListener("click", openCartDrawer);
+    document.getElementById("footerOpenCart").addEventListener("click", (e) => {
+      e.preventDefault();
+      openCartDrawer();
+    });
+    document.getElementById("closeCartBtn").addEventListener("click", closeCartDrawer);
+    document.getElementById("cartBackdrop").addEventListener("click", (e) => {
+      if (e.target.id === "cartBackdrop") closeCartDrawer();
+    });
+
+    document.getElementById("closeDetailBtn").addEventListener("click", closeDetailModal);
+    document.getElementById("detailBackdrop").addEventListener("click", (e) => {
+      if (e.target.id === "detailBackdrop") closeDetailModal();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      renderProducts();
+    });
+
+    document.getElementById("priceFilter").addEventListener("change", (e) => {
+      state.priceRange = e.target.value;
+      renderProducts();
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      renderProducts();
+    });
+
+    document.getElementById("resetFilterBtn").addEventListener("click", resetFilters);
+    document.getElementById("checkoutWaBtn").addEventListener("click", checkoutToWhatsApp);
+
+    document.querySelectorAll("[data-jump-cat]").forEach((el) => {
+      el.addEventListener("click", () => {
+        const cat = el.getAttribute("data-jump-cat");
+        if (CATEGORIES.includes(cat)) {
+          selectCategory(cat);
+        }
+      });
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeCartDrawer();
+        closeDetailModal();
+      }
+    });
+
+    document.getElementById("yearNow").textContent = new Date().getFullYear();
+
+    // Init
+    renderHeroShowcase();
+    renderCategoryTabs();
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
