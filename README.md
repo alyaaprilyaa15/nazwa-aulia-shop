@@ -1,1 +1,0 @@
-# nazwa-aulia-shop
