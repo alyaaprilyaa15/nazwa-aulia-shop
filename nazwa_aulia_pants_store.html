@@ -1,0 +1,2480 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nazwa Aulia Pants Store | Koleksi Celana Premium & Modern</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        /* ==================== 1. CSS RESET & VARIABLES ==================== */
+        :root {
+            --bg-body: #faf9f6;
+            --bg-surface: #ffffff;
+            --bg-muted: #f3f0eb;
+            --bg-accent-soft: #f5ebe4;
+            --text-primary: #1c1917;
+            --text-secondary: #57534e;
+            --text-muted: #78716c;
+            --brand: #8c6249;
+            --brand-dark: #6e4b36;
+            --wa-green: #16a34a;
+            --wa-green-hover: #15803d;
+            --border-color: #e7e5e4;
+            --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.05);
+            --shadow-md: 0 10px 25px rgba(28, 25, 23, 0.08);
+            --shadow-lg: 0 20px 40px rgba(28, 25, 23, 0.16);
+            --radius-sm: 10px;
+            --radius-md: 16px;
+            --radius-lg: 22px;
+            --container-max: 1260px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.5;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        button, input, select, textarea {
+            font-family: inherit;
+            color: inherit;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ==================== 2. STICKY HEADER & NAVBAR ==================== */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+            gap: 16px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .brand-mark {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: var(--text-primary);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        .brand-text-wrap {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 18px;
+            line-height: 1.1;
+            letter-spacing: 0.3px;
+            color: var(--text-primary);
+        }
+
+        .brand-sub {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--brand);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-search-mini {
+            position: relative;
+            width: 210px;
+        }
+
+        .nav-search-mini input {
+            width: 100%;
+            height: 40px;
+            padding: 0 14px 0 36px;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-muted);
+            font-size: 13px;
+            outline: none;
+            transition: all 0.2s;
+        }
+
+        .nav-search-mini input:focus {
+            background: #ffffff;
+            border-color: var(--text-primary);
+        }
+
+        .nav-search-mini svg {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            pointer-events: none;
+        }
+
+        .btn-wa-nav {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            height: 40px;
+            padding: 0 15px;
+            border-radius: 999px;
+            background: var(--wa-green);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: background 0.2s;
+        }
+
+        .btn-wa-nav:hover {
+            background: var(--wa-green-hover);
+        }
+
+        .btn-cart {
+            position: relative;
+            width: 42px;
+            height: 42px;
+            border-radius: 999px;
+            background: var(--bg-muted);
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s;
+            flex-shrink: 0;
+        }
+
+        .btn-cart:hover {
+            background: #e7e5e4;
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: -4px;
+            right: -4px;
+            min-width: 20px;
+            height: 20px;
+            padding: 0 5px;
+            border-radius: 999px;
+            background: var(--text-primary);
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #ffffff;
+        }
+
+        .btn-mobile-menu {
+            display: none;
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: var(--bg-muted);
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+        }
+
+        .mobile-drawer-nav {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            padding: 14px 20px 20px;
+            background: #ffffff;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .mobile-drawer-nav.open {
+            display: flex;
+        }
+
+        .mobile-drawer-nav a {
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .mobile-drawer-nav a:hover {
+            background: var(--bg-muted);
+        }
+
+        /* ==================== 3. HERO BANNER ==================== */
+        .hero-section {
+            background: linear-gradient(135deg, #fdfaf7 0%, #f4ece4 100%);
+            border-bottom: 1px solid var(--border-color);
+            padding: 44px 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: 36px;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: #ffffff;
+            border: 1px solid #e6d8ce;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--brand-dark);
+            margin-bottom: 16px;
+        }
+
+        .hero-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--wa-green);
+        }
+
+        .hero-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: clamp(28px, 4vw, 46px);
+            line-height: 1.15;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+
+        .hero-title span {
+            color: var(--brand);
+        }
+
+        .hero-desc {
+            font-size: 15px;
+            color: var(--text-secondary);
+            max-width: 560px;
+            margin-bottom: 24px;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            height: 48px;
+            padding: 0 24px;
+            border-radius: 14px;
+            background: var(--text-primary);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            transition: transform 0.15s, background 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: #292524;
+            transform: translateY(-1px);
+        }
+
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            height: 48px;
+            padding: 0 22px;
+            border-radius: 14px;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            font-size: 14px;
+            font-weight: 700;
+            transition: all 0.2s;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--text-primary);
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(140, 98, 73, 0.2);
+            max-width: 520px;
+        }
+
+        .stat-item strong {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .stat-item span {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .hero-visual {
+            position: relative;
+            max-width: 380px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .hero-card-img {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            max-height: 440px;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 5px solid #ffffff;
+            box-shadow: var(--shadow-lg);
+            background: #e7e5e4;
+        }
+
+        .hero-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-floating-tag {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            right: 16px;
+            background: rgba(255, 255, 255, 0.96);
+            padding: 12px 16px;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .hero-floating-tag small {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--brand);
+            text-transform: uppercase;
+        }
+
+        .hero-floating-tag strong {
+            font-size: 14px;
+            color: var(--text-primary);
+        }
+
+        .hero-floating-price {
+            padding: 6px 12px;
+            border-radius: 10px;
+            background: var(--text-primary);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        /* ==================== 4. KATALOG & FILTER BAR ==================== */
+        .catalog-section {
+            padding: 48px 0 64px;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto 30px;
+        }
+
+        .section-eyebrow {
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--brand);
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .section-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: clamp(24px, 3vw, 34px);
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .section-subtitle {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* Bar Filter 1 Baris Sejajar di Desktop */
+        .filter-toolbar {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 16px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .filter-top-row {
+            display: grid;
+            grid-template-columns: 1.5fr 2fr 1fr 1fr;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .input-box {
+            position: relative;
+            width: 100%;
+        }
+
+        .input-box svg {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            pointer-events: none;
+        }
+
+        .control-input {
+            width: 100%;
+            height: 42px;
+            padding: 0 14px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-body);
+            font-size: 13px;
+            font-weight: 500;
+            outline: none;
+            transition: border-color 0.2s, background 0.2s;
+        }
+
+        .input-box .control-input {
+            padding-left: 38px;
+        }
+
+        .control-input:focus {
+            background: #ffffff;
+            border-color: var(--text-primary);
+        }
+
+        .category-tabs {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            overflow-x: auto;
+            scrollbar-width: none;
+            padding: 2px 0;
+        }
+
+        .category-tabs::-webkit-scrollbar {
+            display: none;
+        }
+
+        .cat-pill {
+            height: 36px;
+            padding: 0 14px;
+            border-radius: 10px;
+            background: var(--bg-muted);
+            color: var(--text-secondary);
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: all 0.2s;
+            flex-shrink: 0;
+        }
+
+        .cat-pill:hover {
+            background: #e7e5e4;
+            color: var(--text-primary);
+        }
+
+        .cat-pill.active {
+            background: var(--text-primary);
+            color: #ffffff;
+        }
+
+        .filter-meta-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 12px;
+            color: var(--text-muted);
+            padding-top: 10px;
+            border-top: 1px solid #f5f5f4;
+        }
+
+        /* ==================== 5. GRID PRODUK SIMETRIS ==================== */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            align-items: stretch;
+        }
+
+        .product-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .card-media {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            background: #edeae6;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .product-card:hover .card-media img {
+            transform: scale(1.04);
+        }
+
+        .card-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            padding: 5px 11px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+            z-index: 2;
+        }
+
+        .badge-hot { background: #d97706; color: #ffffff; }
+        .badge-sale { background: #e11d48; color: #ffffff; }
+        .badge-new { background: #059669; color: #ffffff; }
+        .badge-fav { background: #1c1917; color: #ffffff; }
+
+        .card-body {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 12px;
+        }
+
+        .card-meta-cat {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--brand);
+        }
+
+        .card-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            line-height: 1.35;
+            color: var(--text-primary);
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 40px;
+            margin-top: 2px;
+        }
+
+        .card-material {
+            font-size: 12px;
+            color: var(--text-muted);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-top: 3px;
+        }
+
+        .card-option-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .option-label {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        .option-label strong {
+            color: var(--text-primary);
+        }
+
+        .size-chart-link {
+            color: var(--brand);
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        .color-swatches {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            flex-wrap: wrap;
+        }
+
+        .swatch-btn {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+
+        .swatch-btn.active {
+            box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--text-primary);
+            transform: scale(1.08);
+        }
+
+        .size-buttons {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 5px;
+        }
+
+        .size-btn {
+            height: 30px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-body);
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            transition: all 0.15s;
+        }
+
+        .size-btn:hover {
+            border-color: var(--text-primary);
+        }
+
+        .size-btn.active {
+            background: var(--text-primary);
+            border-color: var(--text-primary);
+            color: #ffffff;
+        }
+
+        .card-footer {
+            margin-top: auto;
+            padding-top: 10px;
+            border-top: 1px solid #f5f5f4;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .card-price-row {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .price-current {
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--text-primary);
+        }
+
+        .price-old {
+            font-size: 12px;
+            color: #a8a29e;
+            text-decoration: line-through;
+        }
+
+        .card-actions {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 8px;
+        }
+
+        .btn-card-detail {
+            height: 38px;
+            border-radius: 11px;
+            background: var(--bg-muted);
+            color: var(--text-primary);
+            font-size: 12px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            transition: background 0.2s;
+        }
+
+        .btn-card-detail:hover {
+            background: #e7e5e4;
+        }
+
+        .btn-card-add {
+            height: 38px;
+            border-radius: 11px;
+            background: var(--text-primary);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: background 0.2s;
+        }
+
+        .btn-card-add:hover {
+            background: var(--brand-dark);
+        }
+
+        /* Empty State */
+        .empty-state {
+            display: none;
+            text-align: center;
+            padding: 56px 20px;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+        }
+
+        .empty-state.visible {
+            display: block;
+        }
+
+        /* ==================== 6. TENTANG KAMI & KEUNGGULAN ==================== */
+        .about-section {
+            background: #ffffff;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            padding: 56px 0;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .about-img {
+            border-radius: 22px;
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+            background: #f3f0eb;
+            box-shadow: var(--shadow-md);
+        }
+
+        .about-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        .feature-box {
+            padding: 16px;
+            border-radius: 16px;
+            background: var(--bg-body);
+            border: 1px solid var(--border-color);
+        }
+
+        .feature-box h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .feature-box p {
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        /* ==================== 7. FOOTER ==================== */
+        .site-footer {
+            background: #1c1917;
+            color: #d6d3d1;
+            padding: 48px 0 88px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 0.8fr 1.2fr;
+            gap: 32px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid #292524;
+        }
+
+        .footer-title {
+            color: #ffffff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            font-size: 14px;
+        }
+
+        .footer-links a:hover, .footer-links button:hover {
+            color: #ffffff;
+        }
+
+        .owner-card {
+            background: #292524;
+            border: 1px solid #44403c;
+            border-radius: 16px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn-wa-footer {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: var(--wa-green);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 700;
+            transition: background 0.2s;
+        }
+
+        .btn-wa-footer:hover {
+            background: var(--wa-green-hover);
+        }
+
+        .footer-bottom {
+            padding-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 13px;
+            color: #a8a29e;
+        }
+
+        /* ==================== 8. FLOATING WHATSAPP BUTTON ==================== */
+        .floating-wa {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            z-index: 90;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            height: 52px;
+            padding: 0 20px;
+            border-radius: 999px;
+            background: var(--wa-green);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.38);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .floating-wa:hover {
+            background: var(--wa-green-hover);
+            transform: translateY(-2px);
+        }
+
+        /* ==================== 9. MODAL DETAIL PRODUK ==================== */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 200;
+            background: rgba(12, 10, 9, 0.68);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .modal-backdrop.open {
+            display: flex;
+        }
+
+        .modal-dialog {
+            background: #ffffff;
+            width: 100%;
+            max-width: 820px;
+            max-height: 90vh;
+            border-radius: 24px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .modal-header {
+            padding: 16px 22px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--bg-body);
+        }
+
+        .btn-close-circle {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: var(--text-primary);
+        }
+
+        .modal-body {
+            padding: 22px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .modal-top-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 22px;
+        }
+
+        .modal-img-wrap {
+            aspect-ratio: 3 / 4;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #edeae6;
+        }
+
+        .modal-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .modal-info {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .spec-box {
+            background: var(--bg-body);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 12px 14px;
+            font-size: 13px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .modal-color-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 6px 12px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-body);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .modal-color-btn.active {
+            background: var(--text-primary);
+            border-color: var(--text-primary);
+            color: #ffffff;
+        }
+
+        .modal-size-btn {
+            min-width: 44px;
+            height: 38px;
+            padding: 0 12px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-body);
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .modal-size-btn.active {
+            background: var(--text-primary);
+            border-color: var(--text-primary);
+            color: #ffffff;
+        }
+
+        .size-table-wrap {
+            overflow-x: auto;
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+        }
+
+        .size-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+            text-align: left;
+        }
+
+        .size-table th {
+            background: var(--bg-muted);
+            padding: 10px 12px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .size-table td {
+            padding: 9px 12px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-secondary);
+        }
+
+        .modal-footer {
+            padding: 16px 22px;
+            border-top: 1px solid var(--border-color);
+            background: var(--bg-body);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        /* ==================== 10. SLIDE-OVER KERANJANG BELANJA ==================== */
+        .cart-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 210;
+            background: rgba(12, 10, 9, 0.6);
+            backdrop-filter: blur(3px);
+            display: none;
+        }
+
+        .cart-backdrop.open {
+            display: block;
+        }
+
+        .cart-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 220;
+            width: 100%;
+            max-width: 430px;
+            background: #ffffff;
+            box-shadow: -10px 0 35px rgba(0, 0, 0, 0.18);
+            display: flex;
+            flex-direction: column;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .cart-drawer.open {
+            transform: translateX(0);
+        }
+
+        .cart-header {
+            padding: 18px 20px;
+            border-bottom: 1px solid var(--border-color);
+            background: var(--bg-body);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .cart-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: 18px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 12px;
+            padding: 12px;
+            border-radius: 14px;
+            background: var(--bg-body);
+            border: 1px solid var(--border-color);
+        }
+
+        .cart-item-img {
+            width: 64px;
+            height: 82px;
+            border-radius: 10px;
+            object-fit: cover;
+            background: #e7e5e4;
+            flex-shrink: 0;
+        }
+
+        .cart-item-info {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .cart-item-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .cart-item-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-primary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .cart-item-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 8px;
+        }
+
+        .qty-control {
+            display: inline-flex;
+            align-items: center;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            height: 28px;
+        }
+
+        .qty-btn {
+            width: 28px;
+            height: 100%;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .qty-val {
+            min-width: 22px;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .cart-footer {
+            padding: 16px 20px;
+            border-top: 1px solid var(--border-color);
+            background: var(--bg-body);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .cart-total-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .checkout-fields {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .checkout-fields input, .checkout-fields textarea {
+            width: 100%;
+            padding: 9px 12px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: #ffffff;
+            font-size: 13px;
+            outline: none;
+        }
+
+        .checkout-fields input:focus, .checkout-fields textarea:focus {
+            border-color: var(--text-primary);
+        }
+
+        .btn-checkout-wa {
+            height: 46px;
+            border-radius: 14px;
+            background: var(--wa-green);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.25);
+            transition: background 0.2s;
+        }
+
+        .btn-checkout-wa:hover {
+            background: var(--wa-green-hover);
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 84px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 300;
+            background: #1c1917;
+            color: #ffffff;
+            padding: 11px 18px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            box-shadow: var(--shadow-lg);
+            display: none;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .toast.show {
+            display: flex;
+        }
+
+        /* ==================== 11. RESPONSIVE MEDIA QUERIES ==================== */
+        @media (max-width: 1120px) {
+            .product-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .filter-top-row {
+                grid-template-columns: 1fr 1fr;
+            }
+            .filter-top-row .category-tabs {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .nav-links, .nav-search-mini, .btn-wa-nav {
+                display: none;
+            }
+            .btn-mobile-menu {
+                display: flex;
+            }
+            .hero-grid, .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero-visual {
+                max-width: 340px;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 14px;
+            }
+            .modal-top-grid {
+                grid-template-columns: 1fr;
+            }
+            .modal-img-wrap {
+                max-height: 320px;
+            }
+            .modal-footer {
+                grid-template-columns: 1fr;
+            }
+            .filter-top-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+            .floating-wa span {
+                display: none;
+            }
+            .floating-wa {
+                width: 54px;
+                height: 54px;
+                padding: 0;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="site-header">
+        <div class="container navbar">
+            <!-- Kiri: Logo NAZWA AULIA -->
+            <a href="#beranda" class="brand-logo">
+                <div class="brand-mark">NA</div>
+                <div class="brand-text-wrap">
+                    <span class="brand-title">NAZWA AULIA</span>
+                    <span class="brand-sub">Pants & Trousers Store</span>
+                </div>
+            </a>
+
+            <!-- Tengah: Menu Navigasi -->
+            <nav class="nav-links" aria-label="Navigasi Utama">
+                <a href="#beranda">Beranda</a>
+                <a href="#katalog">Katalog Celana</a>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#kontak">Kontak</a>
+            </nav>
+
+            <!-- Kanan: Search, WA & Tombol Keranjang -->
+            <div class="nav-actions">
+                <div class="nav-search-mini">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    <input type="text" id="navSearchInput" placeholder="Cari celana..." oninput="syncSearch(this.value)">
+                </div>
+
+                <a href="https://wa.me/6282249583860?text=Halo%20Kak%20Nazwa%20Aulia,%20saya%20ingin%20bertanya%20tentang%20koleksi%20celana." target="_blank" rel="noopener noreferrer" class="btn-wa-nav">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.359a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.914 9.914 0 0 0 19.08 4.92 9.91 9.91 0 0 0 12.031 2zm5.815 14.267c-.244.688-1.418 1.316-1.958 1.398-.504.076-1.142.108-1.844-.115-.426-.135-.972-.316-1.671-.618-2.938-1.268-4.857-4.228-5.004-4.424-.146-.195-1.195-1.59-1.195-3.033 0-1.442.756-2.151 1.024-2.444.268-.293.586-.366.781-.366.195 0 .39.002.561.01.18.009.422-.068.66.504.244.586.83 2.026.903 2.172.073.147.122.318.024.513-.097.195-.146.317-.293.488-.146.171-.308.382-.439.513-.146.146-.299.305-.128.598.171.293.759 1.252 1.63 2.028 1.12.998 2.063 1.308 2.356 1.454.293.147.464.122.635-.073.171-.195.732-.854.928-1.147.195-.293.39-.244.659-.146.268.097 1.708.805 2.001.952.293.146.488.22.561.342.073.122.073.708-.171 1.396z"/></svg>
+                    <span>0822-4958-3860</span>
+                </a>
+
+                <button type="button" class="btn-cart" onclick="toggleCart()" aria-label="Buka Keranjang Belanja">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+
+                <button type="button" class="btn-mobile-menu" onclick="toggleMobileNav()" aria-label="Menu Navigasi">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div class="mobile-drawer-nav" id="mobileNav">
+            <a href="#beranda" onclick="toggleMobileNav()">Beranda</a>
+            <a href="#katalog" onclick="toggleMobileNav()">Katalog Celana</a>
+            <a href="#tentang" onclick="toggleMobileNav()">Tentang Kami</a>
+            <a href="#kontak" onclick="toggleMobileNav()">Kontak & WhatsApp</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO BANNER ==================== -->
+    <section id="beranda" class="hero-section">
+        <div class="container hero-grid">
+            <div>
+                <div class="hero-pill">
+                    <span class="hero-dot"></span>
+                    <span>Koleksi Terbaru 2026 • By Nazwa Aulia</span>
+                </div>
+                <h1 class="hero-title">
+                    Tampil Percaya Diri dengan Potongan <span>Celana Terbaik.</span>
+                </h1>
+                <p class="hero-desc">
+                    Pilihan lengkap 18 model celana premium—mulai dari Highwaist Jeans, Kulot Scuba & Crinkle, Cargo Streetwear, Chino, hingga Celana Kerja Formal yang nyaman dipakai seharian.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#katalog" class="btn-primary">
+                        <span>Jelajahi 18 Koleksi</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+                    </a>
+                    <a href="https://wa.me/6282249583860?text=Halo%20Kak%20Nazwa%20Aulia,%20boleh%20minta%20rekomendasi%20ukuran%20celana?" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                        <span>Konsultasi Ukuran (WA)</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>Bahan Premium</strong>
+                        <span>Adem & tidak menerawang</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Size S – XXL</strong>
+                        <span>Potongan pas & jenjang</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Order Cepat</strong>
+                        <span>Langsung via WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card-img">
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80"
+                         alt="Koleksi Celana Nazwa Aulia"
+                         onerror="this.src='https://placehold.co/600x800/e6dcd3/3f2e24?text=Nazwa+Aulia+Pants'">
+                </div>
+                <div class="hero-floating-tag">
+                    <div>
+                        <small>Best Seller</small>
+                        <strong>Highwaist Loose Trousers</strong>
+                    </div>
+                    <span class="hero-floating-price">Rp 165.000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== KATALOG PRODUK CELANA ==================== -->
+    <section id="katalog" class="catalog-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">18 Variasi Lengkap</span>
+                <h2 class="section-title">Katalog Koleksi Celana</h2>
+                <p class="section-subtitle">
+                    Pilih kategori, warna, dan ukuran favorit Anda. Klik <strong>Detail</strong> untuk melihat Size Chart atau langsung masukkan ke keranjang.
+                </p>
+            </div>
+
+            <!-- Bar Filter & Pencarian Sejajar -->
+            <div class="filter-toolbar">
+                <div class="filter-top-row">
+                    <!-- 1. Pencarian -->
+                    <div class="input-box">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        <input type="text" id="catalogSearchInput" class="control-input" placeholder="Cari model celana..." oninput="syncSearch(this.value)">
+                    </div>
+
+                    <!-- 2. Kategori Tabs -->
+                    <div class="category-tabs" id="categoryTabs">
+                        <button type="button" class="cat-pill active" data-cat="Semua" onclick="setCategory('Semua')">Semua</button>
+                        <button type="button" class="cat-pill" data-cat="Jeans" onclick="setCategory('Jeans')">Jeans</button>
+                        <button type="button" class="cat-pill" data-cat="Kulot" onclick="setCategory('Kulot')">Kulot</button>
+                        <button type="button" class="cat-pill" data-cat="Cargo" onclick="setCategory('Cargo')">Cargo</button>
+                        <button type="button" class="cat-pill" data-cat="Chino" onclick="setCategory('Chino')">Chino</button>
+                        <button type="button" class="cat-pill" data-cat="Formal" onclick="setCategory('Formal')">Formal</button>
+                        <button type="button" class="cat-pill" data-cat="Kasual/Sport" onclick="setCategory('Kasual/Sport')">Kasual/Sport</button>
+                    </div>
+
+                    <!-- 3. Filter Harga -->
+                    <select id="priceFilter" class="control-input" onchange="renderProducts()" aria-label="Filter Rentang Harga">
+                        <option value="all">Semua Harga</option>
+                        <option value="under150">&lt; Rp 150.000</option>
+                        <option value="150to180">Rp 150rb – 180rb</option>
+                        <option value="above180">&gt; Rp 180.000</option>
+                    </select>
+
+                    <!-- 4. Urutkan -->
+                    <select id="sortSelect" class="control-input" onchange="renderProducts()" aria-label="Urutkan Produk">
+                        <option value="featured">Urutkan: Terlaris</option>
+                        <option value="newest">Terbaru</option>
+                        <option value="price-asc">Harga Terendah</option>
+                        <option value="price-desc">Harga Tertinggi</option>
+                    </select>
+                </div>
+
+                <div class="filter-meta-row">
+                    <span id="resultCount">Menampilkan 18 dari 18 produk celana</span>
+                    <button type="button" onclick="resetAllFilters()" style="color: var(--brand); font-weight: 700;">Reset Filter</button>
+                </div>
+            </div>
+
+            <!-- Grid Kartu Produk -->
+            <div class="product-grid" id="productGrid"></div>
+
+            <!-- State Kosong -->
+            <div class="empty-state" id="emptyState">
+                <h3 style="font-size: 18px; margin-bottom: 6px;">Produk tidak ditemukan</h3>
+                <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">Coba kata kunci lain atau tampilkan semua kategori celana.</p>
+                <button type="button" class="btn-primary" onclick="resetAllFilters()">Tampilkan Semua Celana</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TENTANG KAMI ==================== -->
+    <section id="tentang" class="about-section">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80"
+                     alt="Nazwa Aulia Pants Store"
+                     onerror="this.src='https://placehold.co/800x600/f3f0eb/3f2e24?text=Nazwa+Aulia+Pants+Store'">
+            </div>
+            <div>
+                <span class="section-eyebrow">Tentang Pemilik & Toko</span>
+                <h2 class="section-title">Kualitas Butik, Harga Bersahabat</h2>
+                <p style="font-size: 14px; color: var(--text-secondary); margin-bottom: 12px;">
+                    <strong>Nazwa Aulia Pants Store</strong> dikelola langsung oleh <strong>Nazwa Aulia</strong> untuk menghadirkan koleksi celana wanita & unisex dengan potongan yang nyaman, bahan terkurasi, dan jahitan rapi.
+                </p>
+                <div class="about-features">
+                    <div class="feature-box">
+                        <h4>100% Real Picture</h4>
+                        <p>Foto katalog sesuai dengan warna dan detail kain aslinya.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>Garansi Tukar Ukuran</h4>
+                        <p>Dapat tukar size jika kebesaran atau kekecilan (S&K berlaku).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="kontak" class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">Nazwa Aulia Pants Store</h3>
+                    <p style="font-size: 14px; color: #a8a29e; max-width: 360px;">
+                        Pusat belanja celana Jeans, Kulot, Cargo, Chino, Formal, dan Kasual berkualitas premium dengan pemesanan praktis langsung via WhatsApp.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Navigasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#katalog">Katalog Celana</a></li>
+                        <li><a href="#tentang">Tentang Kami</a></li>
+                        <li><button type="button" onclick="toggleCart()">Keranjang Belanja</button></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Kontak Resmi Pemilik</h4>
+                    <div class="owner-card">
+                        <div style="font-size: 13px;">
+                            <span style="color: #a8a29e; display: block;">Pemilik Toko:</span>
+                            <strong style="color: #ffffff; font-size: 15px;">Nazwa Aulia</strong>
+                        </div>
+                        <a href="https://wa.me/6282249583860?text=Halo%20Kak%20Nazwa%20Aulia,%20saya%20ingin%20memesan%20celana." target="_blank" rel="noopener noreferrer" class="btn-wa-footer">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.359a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.914 9.914 0 0 0 19.08 4.92 9.91 9.91 0 0 0 12.031 2zm5.815 14.267c-.244.688-1.418 1.316-1.958 1.398-.504.076-1.142.108-1.844-.115-.426-.135-.972-.316-1.671-.618-2.938-1.268-4.857-4.228-5.004-4.424-.146-.195-1.195-1.59-1.195-3.033 0-1.442.756-2.151 1.024-2.444.268-.293.586-.366.781-.366.195 0 .39.002.561.01.18.009.422-.068.66.504.244.586.83 2.026.903 2.172.073.147.122.318.024.513-.097.195-.146.317-.293.488-.146.171-.308.382-.439.513-.146.146-.299.305-.128.598.171.293.759 1.252 1.63 2.028 1.12.998 2.063 1.308 2.356 1.454.293.147.464.122.635-.073.171-.195.732-.854.928-1.147.195-.293.39-.244.659-.146.268.097 1.708.805 2.001.952.293.146.488.22.561.342.073.122.073.708-.171 1.396z"/></svg>
+                            <div>
+                                <div style="font-size: 11px; opacity: 0.9;">Chat WhatsApp Resmi</div>
+                                <div>0822-4958-3860 (6282249583860)</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>Nazwa Aulia Pants Store &bull; WhatsApp: 0822-4958-3860</span>
+                <span>&copy; 2026 Hak Cipta Dilindungi</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+    <a href="https://wa.me/6282249583860?text=Halo%20Kak%20Nazwa%20Aulia,%20saya%20ingin%20tanya%20produk%20celananya." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat WhatsApp Nazwa Aulia">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.359a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.914 9.914 0 0 0 19.08 4.92 9.91 9.91 0 0 0 12.031 2zm5.815 14.267c-.244.688-1.418 1.316-1.958 1.398-.504.076-1.142.108-1.844-.115-.426-.135-.972-.316-1.671-.618-2.938-1.268-4.857-4.228-5.004-4.424-.146-.195-1.195-1.59-1.195-3.033 0-1.442.756-2.151 1.024-2.444.268-.293.586-.366.781-.366.195 0 .39.002.561.01.18.009.422-.068.66.504.244.586.83 2.026.903 2.172.073.147.122.318.024.513-.097.195-.146.317-.293.488-.146.171-.308.382-.439.513-.146.146-.299.305-.128.598.171.293.759 1.252 1.63 2.028 1.12.998 2.063 1.308 2.356 1.454.293.147.464.122.635-.073.171-.195.732-.854.928-1.147.195-.293.39-.244.659-.146.268.097 1.708.805 2.001.952.293.146.488.22.561.342.073.122.073.708-.171 1.396z"/></svg>
+        <span>Chat Nazwa Aulia</span>
+    </a>
+
+    <!-- ==================== MODAL DETAIL PRODUK ==================== -->
+    <div class="modal-backdrop" id="detailModal" onclick="if(event.target === this) closeDetailModal()">
+        <div class="modal-dialog" role="dialog" aria-modal="true">
+            <div class="modal-header">
+                <span id="modalCategory" style="font-size: 12px; font-weight: 800; color: var(--brand); text-transform: uppercase;">Kategori</span>
+                <button type="button" class="btn-close-circle" onclick="closeDetailModal()" aria-label="Tutup Detail">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-top-grid">
+                    <div class="modal-img-wrap">
+                        <img id="modalImage" src="" alt="Foto Celana">
+                    </div>
+                    <div class="modal-info">
+                        <div>
+                            <h3 id="modalTitle" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; font-weight: 800; margin-bottom: 4px;">Nama Produk</h3>
+                            <div style="display: flex; align-items: baseline; gap: 10px;">
+                                <strong id="modalPrice" style="font-size: 20px; color: var(--brand-dark);">Rp 0</strong>
+                                <span id="modalOldPrice" style="font-size: 13px; color: #a8a29e; text-decoration: line-through;"></span>
+                            </div>
+                        </div>
+                        <p id="modalDesc" style="font-size: 13px; color: var(--text-secondary);"></p>
+
+                        <div class="spec-box">
+                            <div><strong>Bahan:</strong> <span id="modalMaterial" style="color: var(--text-secondary);"></span></div>
+                            <div><strong>Perawatan:</strong> <span id="modalCare" style="color: var(--text-secondary);"></span></div>
+                        </div>
+
+                        <div>
+                            <div style="font-size: 12px; font-weight: 700; margin-bottom: 6px;">Pilih Warna: <span id="modalColorLabel" style="color: var(--brand);"></span></div>
+                            <div id="modalColorWrap" style="display: flex; flex-wrap: wrap; gap: 8px;"></div>
+                        </div>
+
+                        <div>
+                            <div style="font-size: 12px; font-weight: 700; margin-bottom: 6px;">Pilih Ukuran:</div>
+                            <div id="modalSizeWrap" style="display: flex; flex-wrap: wrap; gap: 8px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="font-size: 13px; font-weight: 800; margin-bottom: 8px;">Panduan Ukuran (Size Chart dalam cm)</h4>
+                    <div class="size-table-wrap">
+                        <table class="size-table">
+                            <thead>
+                                <tr>
+                                    <th>Ukuran</th>
+                                    <th>Lingkar Pinggang</th>
+                                    <th>Lingkar Pinggul</th>
+                                    <th>Lingkar Paha</th>
+                                    <th>Panjang Celana</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>S</strong></td><td>66 – 72 cm</td><td>90 cm</td><td>56 cm</td><td>96 cm</td></tr>
+                                <tr><td><strong>M</strong></td><td>72 – 78 cm</td><td>94 cm</td><td>58 cm</td><td>98 cm</td></tr>
+                                <tr><td><strong>L</strong></td><td>78 – 84 cm</td><td>98 cm</td><td>60 cm</td><td>100 cm</td></tr>
+                                <tr><td><strong>XL</strong></td><td>84 – 92 cm</td><td>104 cm</td><td>63 cm</td><td>102 cm</td></tr>
+                                <tr><td><strong>XXL</strong></td><td>92 – 100 cm</td><td>110 cm</td><td>66 cm</td><td>103 cm</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="modalAddBtn" class="btn-primary">+ Tambah ke Keranjang</button>
+                <button type="button" id="modalWaBtn" class="btn-checkout-wa">Beli Langsung via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SLIDE-OVER KERANJANG BELANJA ==================== -->
+    <div class="cart-backdrop" id="cartBackdrop" onclick="toggleCart()"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang Belanja">
+        <div class="cart-header">
+            <strong style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 17px;">Keranjang Belanja</strong>
+            <button type="button" class="btn-close-circle" onclick="toggleCart()" aria-label="Tutup Keranjang">&times;</button>
+        </div>
+
+        <div class="cart-body" id="cartBody"></div>
+
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-total-row">
+                <span style="font-size: 14px; font-weight: 600; color: var(--text-secondary);">Total Harga:</span>
+                <strong id="cartTotal" style="font-size: 20px; font-weight: 800;">Rp 0</strong>
+            </div>
+
+            <div class="checkout-fields">
+                <input type="text" id="custName" placeholder="Nama Penerima *">
+                <textarea id="custAddress" rows="2" placeholder="Alamat Lengkap Pengiriman (Kecamatan, Kota) *"></textarea>
+                <input type="text" id="custNote" placeholder="Catatan pesanan (opsional)">
+            </div>
+
+            <button type="button" class="btn-checkout-wa" onclick="checkoutWhatsApp()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.359a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.914 9.914 0 0 0 19.08 4.92 9.91 9.91 0 0 0 12.031 2zm5.815 14.267c-.244.688-1.418 1.316-1.958 1.398-.504.076-1.142.108-1.844-.115-.426-.135-.972-.316-1.671-.618-2.938-1.268-4.857-4.228-5.004-4.424-.146-.195-1.195-1.59-1.195-3.033 0-1.442.756-2.151 1.024-2.444.268-.293.586-.366.781-.366.195 0 .39.002.561.01.18.009.422-.068.66.504.244.586.83 2.026.903 2.172.073.147.122.318.024.513-.097.195-.146.317-.293.488-.146.171-.308.382-.439.513-.146.146-.299.305-.128.598.171.293.759 1.252 1.63 2.028 1.12.998 2.063 1.308 2.356 1.454.293.147.464.122.635-.073.171-.195.732-.854.928-1.147.195-.293.39-.244.659-.146.268.097 1.708.805 2.001.952.293.146.488.22.561.342.073.122.073.708-.171 1.396z"/></svg>
+                <span>Checkout via WhatsApp</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Toast -->
+    <div class="toast" id="toastBox">
+        <span id="toastText">Berhasil ditambahkan ke keranjang</span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        const OWNER_NAME = "Nazwa Aulia";
+        const WA_NUMBER = "6282249583860";
+
+        // 18 Variasi Produk Celana Lengkap
+        const products = [
+            {
+                id: 1,
+                name: "Highwaist Loose Jeans Vintage",
+                category: "Jeans",
+                price: 185000,
+                oldPrice: 225000,
+                badge: "Terlaris",
+                badgeClass: "badge-hot",
+                isNew: false,
+                isBest: true,
+                material: "Cotton Denim Non-Stretch 12oz",
+                care: "Cuci terbalik dengan air dingin, hindari pemutih, jemur di tempat teduh.",
+                desc: "Celana jeans potongan highwaist loose yang memberikan siluet kaki lebih jenjang dan nyaman untuk aktivitas seharian.",
+                image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Light Blue", hex: "#7da2c8" }, { name: "Medium Wash", hex: "#4a6b8c" }, { name: "Dark Navy", hex: "#1e2d3d" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 2,
+                name: "Baggy Denim Washed Black",
+                category: "Jeans",
+                price: 195000,
+                oldPrice: 235000,
+                badge: "Diskon 17%",
+                badgeClass: "badge-sale",
+                isNew: true,
+                isBest: true,
+                material: "Denim Washed Bio-Bleach 13oz",
+                care: "Pisahkan pada pencucian pertama, setrika suhu sedang dari bagian dalam.",
+                desc: "Celana jeans model baggy dengan efek snow-washed hitam keabuan yang modern dan leluasa dipakai bergerak.",
+                image: "https://images.unsplash.com/photo-1604176354204-9268737828e4?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Washed Black", hex: "#2c2c2e" }, { name: "Charcoal", hex: "#5a5d62" }, { name: "Retro Blue", hex: "#5b7c99" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 3,
+                name: "Boyfriend Jeans Soft Denim",
+                category: "Jeans",
+                price: 179000,
+                oldPrice: null,
+                badge: "Baru",
+                badgeClass: "badge-new",
+                isNew: true,
+                isBest: false,
+                material: "Soft Cotton Denim 11.5oz",
+                care: "Cuci manual atau mode lembut agar serat denim tetap halus.",
+                desc: "Potongan boyfriend jeans santai dengan aksen detail rapi, cocok dipadukan dengan kemeja oversized maupun kaos polos.",
+                image: "https://images.unsplash.com/photo-1582418702059-97ebafb35d09?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Sky Blue", hex: "#8fb5d9" }, { name: "Ice Blue", hex: "#b8d0e8" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 4,
+                name: "Cutbray Flare Jeans Retro",
+                category: "Jeans",
+                price: 189000,
+                oldPrice: 215000,
+                badge: "Terlaris",
+                badgeClass: "badge-hot",
+                isNew: false,
+                isBest: true,
+                material: "Stretch Comfort Denim 11oz",
+                care: "Cuci dengan deterjen lembut, hindari pengering suhu tinggi.",
+                desc: "Celana jeans model cutbray (flare) klasik modern yang melebar elegan dari lutut ke bawah.",
+                image: "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Classic Indigo", hex: "#2f486d" }, { name: "Vintage Blue", hex: "#6789ab" }, { name: "Jet Black", hex: "#1c1c1e" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 5,
+                name: "Kulot Scuba Premium Highwaist",
+                category: "Kulot",
+                price: 135000,
+                oldPrice: 165000,
+                badge: "Terlaris",
+                badgeClass: "badge-hot",
+                isNew: false,
+                isBest: true,
+                material: "Scuba HQ Import Gramasi 280",
+                care: "Bilas lembut dan gantung, bahan jatuh dan anti kusut.",
+                desc: "Kulot bestseller berbahan scuba tebal yang jatuh sempurna, dilengkapi lipatan depan rapi untuk tampilan formal maupun kasual.",
+                image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Ivory Cream", hex: "#f3ece0" }, { name: "Hitam Pekat", hex: "#18181b" }, { name: "Mocca Latte", hex: "#a68973" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 6,
+                name: "Kulot Crinkle Airflow Pleats",
+                category: "Kulot",
+                price: 125000,
+                oldPrice: 149000,
+                badge: "Diskon 16%",
+                badgeClass: "badge-sale",
+                isNew: true,
+                isBest: true,
+                material: "Cey Crinkle Airflow Import",
+                care: "Cuci biasa dan langsung jemur dengan hanger, tanpa perlu disetrika.",
+                desc: "Kulot ringan dan sejuk berbahan crinkle airflow yang tidak mudah kusut, sangat praktis untuk kuliah atau traveling.",
+                image: "https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Sage Green", hex: "#8fa38e" }, { name: "Dusty Pink", hex: "#d6a2a8" }, { name: "Black", hex: "#1f1f1f" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 7,
+                name: "Palazzo Linen Wide Leg Pants",
+                category: "Kulot",
+                price: 155000,
+                oldPrice: null,
+                badge: "Baru",
+                badgeClass: "badge-new",
+                isNew: true,
+                isBest: false,
+                material: "Linen Rami Premium",
+                care: "Cuci air dingin, setrika suhu sedang saat agak lembap.",
+                desc: "Celana palazzo potongan lebar dengan tekstur linen alami yang adem dan menyerap keringat dengan baik.",
+                image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Oatmeal", hex: "#dfd5c5" }, { name: "Terracotta", hex: "#b85d43" }, { name: "Olive", hex: "#556b2f" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 8,
+                name: "Cargo Parasut Streetwear Drawstring",
+                category: "Cargo",
+                price: 169000,
+                oldPrice: 199000,
+                badge: "Terlaris",
+                badgeClass: "badge-hot",
+                isNew: true,
+                isBest: true,
+                material: "Micro Crinkle Parachute",
+                care: "Cuci lembut dengan air dingin, jangan disetrika suhu panas.",
+                desc: "Celana cargo parasut kekinian dengan stopper tali serut di pinggang dan pergelangan kaki.",
+                image: "https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Ash Grey", hex: "#9ca3af" }, { name: "Jet Black", hex: "#171717" }, { name: "Army Green", hex: "#4b5320" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 9,
+                name: "Cargo Twill 6-Pocket Heavy Duty",
+                category: "Cargo",
+                price: 179000,
+                oldPrice: null,
+                badge: "Favorit",
+                badgeClass: "badge-fav",
+                isNew: false,
+                isBest: true,
+                material: "Cotton Twill Sweding Tebal",
+                care: "Cuci mesin mode normal, balik bagian dalam saat menjemur.",
+                desc: "Celana cargo katun twill kokoh dengan 6 kantong fungsional berpenutup kancing untuk tampilan kasual maupun outdoor.",
+                image: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Khaki", hex: "#c3b091" }, { name: "Olive Drab", hex: "#556b2f" }, { name: "Black", hex: "#1c1917" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 10,
+                name: "Cargo Loose Straight Minimalist",
+                category: "Cargo",
+                price: 172000,
+                oldPrice: 195000,
+                badge: "Diskon 12%",
+                badgeClass: "badge-sale",
+                isNew: false,
+                isBest: false,
+                material: "Cotton Drill American Soft",
+                care: "Cuci dengan warna senada, setrika suhu sedang.",
+                desc: "Cargo potongan straight dengan saku samping rata yang memberi kesan rapi sekaligus sporty.",
+                image: "https://images.unsplash.com/photo-1583846783214-7229a91b20ed?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Sand Beige", hex: "#dfd3be" }, { name: "Dark Charcoal", hex: "#374151" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 11,
+                name: "Chino Slim Fit Stretch Mocca",
+                category: "Chino",
+                price: 159000,
+                oldPrice: 185000,
+                badge: "Terlaris",
+                badgeClass: "badge-hot",
+                isNew: false,
+                isBest: true,
+                material: "Cotton Twill Combed Stretch",
+                care: "Cuci terbalik, setrika suhu sedang agar warna awet.",
+                desc: "Celana chino unisex potongan slim fit lentur yang nyaman dipakai ngantor maupun hangout.",
+                image: "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Mocca", hex: "#9c7c64" }, { name: "Cream", hex: "#e8dec8" }, { name: "Black", hex: "#1c1c1c" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 12,
+                name: "Chino Regular Straight Ankle",
+                category: "Chino",
+                price: 162000,
+                oldPrice: null,
+                badge: "Baru",
+                badgeClass: "badge-new",
+                isNew: true,
+                isBest: false,
+                material: "100% Cotton Chino Twill",
+                care: "Cuci biasa, gantung rapi setelah kering.",
+                desc: "Celana chino potongan regular straight dengan panjang semata kaki untuk gaya smart-casual yang bersih.",
+                image: "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Beige", hex: "#d8c9b0" }, { name: "Navy Blue", hex: "#1b2a4a" }, { name: "Olive", hex: "#5a6650" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 13,
+                name: "Office Trousers Highwaist Tailor",
+                category: "Formal",
+                price: 168000,
+                oldPrice: 195000,
+                badge: "Terlaris",
+                badgeClass: "badge-hot",
+                isNew: false,
+                isBest: true,
+                material: "Semi Wool Gabardine Premium",
+                care: "Setrika dengan pelapis kain tipis pada suhu sedang.",
+                desc: "Celana kerja formal dengan detail lipit depan (pleated) dan resleting YKK untuk kesan profesional.",
+                image: "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Black", hex: "#18181b" }, { name: "Taupe", hex: "#8b7d70" }, { name: "Espresso", hex: "#4a3525" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 14,
+                name: "Celana Bahan Slim Kantor",
+                category: "Formal",
+                price: 155000,
+                oldPrice: null,
+                badge: "Favorit",
+                badgeClass: "badge-fav",
+                isNew: false,
+                isBest: false,
+                material: "Teflon Twist Formal Fabric",
+                care: "Cuci lembut, keringkan dengan hanger jepit.",
+                desc: "Celana bahan potongan slim standar formal yang anti kusut dan nyaman dipakai duduk bekerja seharian.",
+                image: "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Charcoal", hex: "#333333" }, { name: "Midnight Navy", hex: "#192236" }, { name: "Black", hex: "#111111" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 15,
+                name: "Tartan Plaid Ankle Pants Korean",
+                category: "Formal",
+                price: 149000,
+                oldPrice: 175000,
+                badge: "Diskon 15%",
+                badgeClass: "badge-sale",
+                isNew: true,
+                isBest: false,
+                material: "Cotton Yarn-Dyed Tartan",
+                care: "Cuci dengan air dingin, hindari pemutih agar motif kotak cerah.",
+                desc: "Celana motif kotak-kotak tartan ala Korean style yang manis dipadukan dengan blazer maupun cardigan.",
+                image: "https://images.unsplash.com/photo-1583846783214-7229a91b20ed?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Brown Plaid", hex: "#7c5841" }, { name: "Grey Plaid", hex: "#6b7280" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 16,
+                name: "Jogger Fleece Cozy Minimalist",
+                category: "Kasual/Sport",
+                price: 139000,
+                oldPrice: 165000,
+                badge: "Diskon 15%",
+                badgeClass: "badge-sale",
+                isNew: false,
+                isBest: false,
+                material: "Cotton Fleece Gramasi 280",
+                care: "Cuci air dingin, hindari menyikat bagian dalam fleece.",
+                desc: "Celana jogger dengan karet pergelangan kaki yang pas dan tali serut pinggang, nyaman untuk olahraga maupun santai.",
+                image: "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Misty Grey", hex: "#b4b8bf" }, { name: "Charcoal", hex: "#36393f" }, { name: "Navy", hex: "#1e3a5f" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 17,
+                name: "Flare Knit Ribbed Pants",
+                category: "Kasual/Sport",
+                price: 138000,
+                oldPrice: 160000,
+                badge: "Baru",
+                badgeClass: "badge-new",
+                isNew: true,
+                isBest: true,
+                material: "Premium Ribbed Knit Stretch",
+                care: "Cuci tangan, jemur mendatar agar rajutan tetap presisi.",
+                desc: "Celana rajut rib berpotongan flare yang super elastis, tebal, dan tidak menerawang.",
+                image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Black", hex: "#1a1a1a" }, { name: "Coffee", hex: "#6f4e37" }, { name: "Oat", hex: "#dfd3c3" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            },
+            {
+                id: 18,
+                name: "Highwaist Legging Sport & Daily",
+                category: "Kasual/Sport",
+                price: 115000,
+                oldPrice: 135000,
+                badge: "Hemat",
+                badgeClass: "badge-new",
+                isNew: false,
+                isBest: false,
+                material: "Spandex Nylon Cotton Soft",
+                care: "Cuci air dingin, hindari pelembut pakaian berlebih.",
+                desc: "Legging highwaist dengan karet pinggang lebar yang nyaman untuk yoga, gym, maupun inner tunik harian.",
+                image: "https://images.unsplash.com/photo-1506629905607-d405b7a30db9?auto=format&fit=crop&w=700&q=80",
+                colors: [{ name: "Jet Black", hex: "#121212" }, { name: "Dark Grey", hex: "#4b5563" }, { name: "Maroon", hex: "#6b1d2f" }],
+                sizes: ["S", "M", "L", "XL", "XXL"]
+            }
+        ];
+
+        // State
+        let activeCategory = "Semua";
+        let searchQuery = "";
+        let selectedSizes = {};
+        let selectedColors = {};
+        let cart = JSON.parse(localStorage.getItem("nazwa_aulia_cart_v3")) || [];
+        let modalProduct = null;
+        let modalSize = "M";
+        let modalColor = "";
+
+        products.forEach(p => {
+            selectedSizes[p.id] = "M";
+            selectedColors[p.id] = p.colors[0].name;
+        });
+
+        function formatIDR(num) {
+            return "Rp " + num.toLocaleString("id-ID");
+        }
+
+        function showToast(msg) {
+            const box = document.getElementById("toastBox");
+            document.getElementById("toastText").textContent = msg;
+            box.classList.add("show");
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => box.classList.remove("show"), 2600);
+        }
+
+        function toggleMobileNav() {
+            document.getElementById("mobileNav").classList.toggle("open");
+        }
+
+        function syncSearch(val) {
+            searchQuery = val;
+            document.getElementById("navSearchInput").value = val;
+            document.getElementById("catalogSearchInput").value = val;
+            renderProducts();
+        }
+
+        function setCategory(cat) {
+            activeCategory = cat;
+            document.querySelectorAll(".cat-pill").forEach(btn => {
+                btn.classList.toggle("active", btn.dataset.cat === cat);
+            });
+            renderProducts();
+        }
+
+        function resetAllFilters() {
+            searchQuery = "";
+            document.getElementById("navSearchInput").value = "";
+            document.getElementById("catalogSearchInput").value = "";
+            document.getElementById("priceFilter").value = "all";
+            document.getElementById("sortSelect").value = "featured";
+            setCategory("Semua");
+        }
+
+        function pickCardColor(id, colorName) {
+            selectedColors[id] = colorName;
+            renderProducts();
+        }
+
+        function pickCardSize(id, size) {
+            selectedSizes[id] = size;
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const q = searchQuery.toLowerCase().trim();
+            const priceVal = document.getElementById("priceFilter").value;
+            const sortVal = document.getElementById("sortSelect").value;
+            const grid = document.getElementById("productGrid");
+            const empty = document.getElementById("emptyState");
+
+            let list = products.filter(p => {
+                const matchCat = activeCategory === "Semua" || p.category === activeCategory;
+                const matchText = p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || p.material.toLowerCase().includes(q);
+                let matchPrice = true;
+                if (priceVal === "under150") matchPrice = p.price < 150000;
+                else if (priceVal === "150to180") matchPrice = p.price >= 150000 && p.price <= 180000;
+                else if (priceVal === "above180") matchPrice = p.price > 180000;
+                return matchCat && matchText && matchPrice;
+            });
+
+            if (sortVal === "price-asc") list.sort((a, b) => a.price - b.price);
+            else if (sortVal === "price-desc") list.sort((a, b) => b.price - a.price);
+            else if (sortVal === "newest") list.sort((a, b) => (b.isNew ? 1 : 0) - (a.isNew ? 1 : 0));
+            else list.sort((a, b) => (b.isBest ? 1 : 0) - (a.isBest ? 1 : 0));
+
+            document.getElementById("resultCount").textContent = `Menampilkan ${list.length} dari ${products.length} produk celana`;
+
+            if (list.length === 0) {
+                grid.innerHTML = "";
+                empty.classList.add("visible");
+                return;
+            }
+
+            empty.classList.remove("visible");
+            grid.innerHTML = list.map(p => {
+                const curColor = selectedColors[p.id];
+                const curSize = selectedSizes[p.id];
+                return `
+                <article class="product-card">
+                    <div class="card-media">
+                        <span class="card-badge ${p.badgeClass}">${p.badge}</span>
+                        <img src="${p.image}" alt="${p.name}" loading="lazy"
+                             onerror="this.src='https://placehold.co/600x800/f3f0eb/3f2e24?text=${encodeURIComponent(p.name)}'">
+                    </div>
+                    <div class="card-body">
+                        <div>
+                            <div class="card-meta-cat">${p.category}</div>
+                            <h3 class="card-title" title="${p.name}">${p.name}</h3>
+                            <p class="card-material" title="${p.material}">${p.material}</p>
+                        </div>
+
+                        <div class="card-option-group">
+                            <div class="option-label">
+                                <span>Warna: <strong>${curColor}</strong></span>
+                            </div>
+                            <div class="color-swatches">
+                                ${p.colors.map(c => `
+                                    <button type="button" class="swatch-btn ${curColor === c.name ? 'active' : ''}"
+                                            style="background-color: ${c.hex};"
+                                            title="${c.name}"
+                                            onclick="pickCardColor(${p.id}, '${c.name}')"></button>
+                                `).join("")}
+                            </div>
+                        </div>
+
+                        <div class="card-option-group">
+                            <div class="option-label">
+                                <span>Ukuran: <strong>${curSize}</strong></span>
+                                <button type="button" class="size-chart-link" onclick="openDetailModal(${p.id})">Size Chart</button>
+                            </div>
+                            <div class="size-buttons">
+                                ${p.sizes.map(s => `
+                                    <button type="button" class="size-btn ${curSize === s ? 'active' : ''}"
+                                            onclick="pickCardSize(${p.id}, '${s}')">${s}</button>
+                                `).join("")}
+                            </div>
+                        </div>
+
+                        <div class="card-footer">
+                            <div class="card-price-row">
+                                <span class="price-current">${formatIDR(p.price)}</span>
+                                ${p.oldPrice ? `<span class="price-old">${formatIDR(p.oldPrice)}</span>` : ""}
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn-card-detail" onclick="openDetailModal(${p.id})">Detail</button>
+                                <button type="button" class="btn-card-add" onclick="addToCart(${p.id}, '${curColor}', '${curSize}')">+ Keranjang</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                `;
+            }).join("");
+        }
+
+        // Modal Detail
+        function openDetailModal(id) {
+            const p = products.find(item => item.id === id);
+            if (!p) return;
+            modalProduct = p;
+            modalColor = selectedColors[p.id];
+            modalSize = selectedSizes[p.id];
+
+            document.getElementById("modalCategory").textContent = p.category;
+            document.getElementById("modalImage").src = p.image;
+            document.getElementById("modalTitle").textContent = p.name;
+            document.getElementById("modalPrice").textContent = formatIDR(p.price);
+            document.getElementById("modalOldPrice").textContent = p.oldPrice ? formatIDR(p.oldPrice) : "";
+            document.getElementById("modalDesc").textContent = p.desc;
+            document.getElementById("modalMaterial").textContent = p.material;
+            document.getElementById("modalCare").textContent = p.care;
+
+            renderModalSelectors();
+
+            document.getElementById("modalAddBtn").onclick = () => {
+                addToCart(p.id, modalColor, modalSize);
+                closeDetailModal();
+            };
+
+            document.getElementById("modalWaBtn").onclick = () => {
+                const msg = `Halo Kak ${OWNER_NAME}, saya ingin memesan:\n` +
+                            `• Produk: *${p.name}*\n` +
+                            `• Warna: *${modalColor}*\n` +
+                            `• Ukuran: *${modalSize}*\n` +
+                            `• Harga: *${formatIDR(p.price)}*\n\n` +
+                            `Apakah stok tersedia? Terima kasih!`;
+                window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+            };
+
+            document.getElementById("detailModal").classList.add("open");
+        }
+
+        function renderModalSelectors() {
+            if (!modalProduct) return;
+            document.getElementById("modalColorLabel").textContent = modalColor;
+            document.getElementById("modalColorWrap").innerHTML = modalProduct.colors.map(c => `
+                <button type="button" class="modal-color-btn ${modalColor === c.name ? 'active' : ''}"
+                        onclick="setModalColor('${c.name}')">
+                    <span style="width:12px;height:12px;border-radius:50%;background:${c.hex};border:1px solid rgba(0,0,0,0.2);"></span>
+                    <span>${c.name}</span>
+                </button>
+            `).join("");
+
+            document.getElementById("modalSizeWrap").innerHTML = modalProduct.sizes.map(s => `
+                <button type="button" class="modal-size-btn ${modalSize === s ? 'active' : ''}"
+                        onclick="setModalSize('${s}')">${s}</button>
+            `).join("");
+        }
+
+        function setModalColor(c) {
+            modalColor = c;
+            selectedColors[modalProduct.id] = c;
+            renderModalSelectors();
+            renderProducts();
+        }
+
+        function setModalSize(s) {
+            modalSize = s;
+            selectedSizes[modalProduct.id] = s;
+            renderModalSelectors();
+            renderProducts();
+        }
+
+        function closeDetailModal() {
+            document.getElementById("detailModal").classList.remove("open");
+        }
+
+        // Keranjang Belanja
+        function toggleCart() {
+            document.getElementById("cartBackdrop").classList.toggle("open");
+            document.getElementById("cartDrawer").classList.toggle("open");
+        }
+
+        function addToCart(id, color, size) {
+            const p = products.find(item => item.id === id);
+            if (!p) return;
+            const idx = cart.findIndex(item => item.id === id && item.color === color && item.size === size);
+            if (idx > -1) {
+                cart[idx].qty += 1;
+            } else {
+                cart.push({ id: p.id, name: p.name, price: p.price, image: p.image, color, size, qty: 1 });
+            }
+            saveCart();
+            showToast(`${p.name} (${color}, ${size}) masuk keranjang`);
+        }
+
+        function changeQty(idx, delta) {
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            saveCart();
+        }
+
+        function removeItem(idx) {
+            cart.splice(idx, 1);
+            saveCart();
+        }
+
+        function saveCart() {
+            localStorage.setItem("nazwa_aulia_cart_v3", JSON.stringify(cart));
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById("cartBadge").textContent = totalQty;
+
+            const body = document.getElementById("cartBody");
+            const footer = document.getElementById("cartFooter");
+
+            if (cart.length === 0) {
+                body.innerHTML = `
+                    <div style="text-align: center; padding: 48px 16px; color: var(--text-muted);">
+                        <strong style="display: block; color: var(--text-primary); font-size: 16px; margin-bottom: 4px;">Keranjang Masih Kosong</strong>
+                        <span style="font-size: 13px;">Silakan pilih celana favorit Anda dari katalog.</span>
+                    </div>
+                `;
+                footer.style.display = "none";
+                return;
+            }
+
+            footer.style.display = "flex";
+            let grandTotal = 0;
+
+            body.innerHTML = cart.map((item, i) => {
+                const sub = item.price * item.qty;
+                grandTotal += sub;
+                return `
+                <div class="cart-item">
+                    <img src="${item.image}" alt="${item.name}" class="cart-item-img">
+                    <div class="cart-item-info">
+                        <div>
+                            <div class="cart-item-top">
+                                <div class="cart-item-title">${item.name}</div>
+                                <button type="button" onclick="removeItem(${i})" style="color: #dc2626; font-size: 12px; font-weight: 700;">Hapus</button>
+                            </div>
+                            <div style="font-size: 12px; color: var(--text-secondary); margin-top: 2px;">
+                                Warna: <strong>${item.color}</strong> &bull; Size: <strong>${item.size}</strong>
+                            </div>
+                        </div>
+                        <div class="cart-item-bottom">
+                            <strong style="font-size: 13px; color: var(--brand-dark);">${formatIDR(sub)}</strong>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="changeQty(${i}, -1)">-</button>
+                                <span class="qty-val">${item.qty}</span>
+                                <button type="button" class="qty-btn" onclick="changeQty(${i}, 1)">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                `;
+            }).join("");
+
+            document.getElementById("cartTotal").textContent = formatIDR(grandTotal);
+        }
+
+        function checkoutWhatsApp() {
+            if (cart.length === 0) return;
+            const name = document.getElementById("custName").value.trim();
+            const address = document.getElementById("custAddress").value.trim();
+            const note = document.getElementById("custNote").value.trim();
+
+            if (!name || !address) {
+                showToast("Mohon isi Nama Penerima & Alamat Pengiriman!");
+                return;
+            }
+
+            let lines = "";
+            let total = 0;
+            cart.forEach((item, idx) => {
+                const sub = item.price * item.qty;
+                total += sub;
+                lines += `${idx + 1}. *${item.name}*\n   Warna: ${item.color} | Ukuran: ${item.size} | Jumlah: ${item.qty} pcs | Subtotal: ${formatIDR(sub)}\n`;
+            });
+
+            const message = `Halo Kak *${OWNER_NAME}*, saya ingin memesan celana dari *Nazwa Aulia Pants Store*:\n\n` +
+                            `*RINCIAN PESANAN:*\n${lines}\n` +
+                            `*Total Harga:* ${formatIDR(total)}\n` +
+                            `------------------------------\n` +
+                            `*DATA PENGIRIMAN:*\n` +
+                            `• Nama Penerima: ${name}\n` +
+                            `• Alamat: ${address}\n` +
+                            `• Catatan: ${note || "-"}\n\n` +
+                            `Mohon info ongkir & pembayaran ya Kak. Terima kasih!`;
+
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            renderProducts();
+            saveCart();
+        });
+    </script>
+</body>
+</html>
